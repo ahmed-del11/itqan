@@ -1,0 +1,66 @@
+recitations checked: 698  (skipped > 29 s: 4)   words: 3169
+FALSE ALARMS, basic level (clear mistakes only): 43/3169 words = 1.36%   |  recitations with zero remarks: 658/698
+FALSE ALARMS, tajweed level (everything): 91/3169 words = 2.87%   |  recitations with zero remarks: 613/698
+wrongly said 'not this ayah': 6   |  free-mode ayah found: 640/698   |  median time per ayah: 33 ms
+
+--- by style
+murattal   67/2490 =  2.69%
+mujawwad   23/501  =  4.59%
+muallim     1/178  =  0.56%
+
+--- by reciter  (★ = held out from training)
+  Minshawy_Mujawwad_64kbps                    17/167  = 10.18%   (min sim 0.26)
+★ Khaalid_Abdullaah_al-Qahtaanee_192kbps      11/178  =  6.18%   (min sim 0.60)
+  Yasser_Ad-Dussary_128kbps                   10/171  =  5.85%   (min sim 0.39)
+  Maher_AlMuaiqly_64kbps                       8/182  =  4.40%   (min sim 0.60)
+  Saood_ash-Shuraym_64kbps                     7/178  =  3.93%   (min sim 0.60)
+  Abdurrahmaan_As-Sudais_64kbps                7/182  =  3.85%   (min sim 0.65)
+  Mohammad_al_Tablaway_64kbps                  6/178  =  3.37%   (min sim 0.89)
+  Abdul_Basit_Mujawwad_128kbps                 6/167  =  3.59%   (min sim 0.80)
+  Ayman_Sowaid_64kbps                          5/178  =  2.81%   (min sim 0.60)
+  Muhammad_Ayyoub_64kbps                       3/178  =  1.69%   (min sim 0.80)
+  Alafasy_64kbps                               3/178  =  1.69%   (min sim 0.80)
+  Minshawy_Murattal_128kbps                    2/178  =  1.12%   (min sim 0.80)
+  Ali_Jaber_64kbps                             2/175  =  1.14%   (min sim 0.48)
+  Husary_64kbps                                1/178  =  0.56%   (min sim 0.98)
+  Husary_Muallim_128kbps                       1/178  =  0.56%   (min sim 0.48)
+  Abdul_Basit_Murattal_64kbps                  1/178  =  0.56%   (min sim 0.96)
+  Hudhaify_64kbps                              1/178  =  0.56%   (min sim 0.60)
+  Husary_Mujawwad_64kbps                       0/167  =  0.00%   (min sim 0.94)
+
+--- false alarms by rule
+letter                       jali   25
+ghunnah                      khafi  16
+qalqalah                     khafi  15
+LazemMaddRule                khafi  14
+dropped                      jali   14
+idgham_ghunnah               khafi  6
+added                        jali   5
+NormalMaddRule               khafi  3
+shadda                       jali   2
+vowel                        jali   2
+word                         jali   1
+AaredMaddRule                khafi  1
+
+--- most-flagged words (word @ ayah: how many reciters)
+36:1    يسٓ                10
+2:1     الٓمٓ              8
+113:4   ٱلنَّفَّـٰثَـٰتِ   6
+1:7     ٱلضَّآلِّينَ      5
+67:2    عَمَلًۭا           4
+97:1    إِنَّآ            3
+97:2    ٱلْقَدْرِ          3
+97:4    مِّن               3
+113:3   غَاسِقٍ            2
+97:5    مَطْلَعِ           2
+97:5    ٱلْفَجْرِ          2
+103:2   خُسْرٍ             2
+113:5   حَسَدَ             2
+108:2   لِرَبِّكَ          1
+114:4   ٱلْوَسْوَاسِ       1
+
+--- the user's two remarks — what happens with the sheikhs?
+ٱلْحَمْدُ (1:2): flagged on 0/18 reciters
+ٱلدِّينِ (1:4): flagged on 0/18 reciters
+
+--- skipped (longer than the model's 30 s window — needs chunking): Abdul_Basit_Mujawwad_128kbps 67:2 (31.2s), Husary_Mujawwad_64kbps 67:2 (30.8s), Minshawy_Mujawwad_64kbps 1:7 (34.8s), Minshawy_Mujawwad_64kbps 103:3 (30.5s)

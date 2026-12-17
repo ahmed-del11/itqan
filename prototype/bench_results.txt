@@ -1,0 +1,111 @@
+====================================================================== 
+1) CORRECT recitations (every remark here is a false alarm)
+======================================================================
+Alafasy   1:1     6.0s audio | mel   1.3ms model  21.7ms rules   4.1ms | sim 1.00 | flagged 0/4
+Alafasy   1:2     5.6s audio | mel   1.1ms model  19.9ms rules   4.2ms | sim 1.00 | flagged 0/4
+Alafasy   1:5     6.7s audio | mel   1.4ms model  24.4ms rules   3.8ms | sim 1.00 | flagged 0/4
+Alafasy   1:7    13.2s audio | mel   2.6ms model  55.5ms rules  16.0ms | sim 1.00 | flagged 0/9
+Alafasy   2:4    15.8s audio | mel   2.8ms model  70.1ms rules  25.0ms | sim 1.00 | flagged 0/12
+Alafasy   112:1     3.0s audio | mel   0.6ms model  11.1ms rules   3.0ms | sim 1.00 | flagged 0/4
+Alafasy   112:2     2.5s audio | mel   0.5ms model  10.8ms rules   1.5ms | sim 1.00 | flagged 0/2
+Alafasy   112:3     3.0s audio | mel   0.6ms model  11.1ms rules   2.9ms | sim 1.00 | flagged 0/4
+Alafasy   112:4     4.9s audio | mel   0.9ms model  17.3ms rules   4.6ms | sim 1.00 | flagged 0/5
+Husary    1:1     5.1s audio | mel   0.8ms model  20.1ms rules   4.1ms | sim 1.00 | flagged 0/4
+Husary    1:2     6.2s audio | mel   1.2ms model  22.5ms rules   3.9ms | sim 1.00 | flagged 0/4
+Husary    1:5     6.8s audio | mel   1.1ms model  23.4ms rules   4.3ms | sim 1.00 | flagged 0/4
+Husary    1:7    14.9s audio | mel   2.3ms model  59.2ms rules  15.5ms | sim 1.00 | flagged 0/9
+Husary    2:4    22.1s audio | mel   4.5ms model 107.0ms rules  24.5ms | sim 1.00 | flagged 0/12
+Husary    112:1     5.8s audio | mel   1.2ms model  19.8ms rules   3.0ms | sim 1.00 | flagged 0/4
+Husary    112:2     5.0s audio | mel   0.7ms model  17.3ms rules   1.4ms | sim 1.00 | flagged 0/2
+Husary    112:3     5.9s audio | mel   0.9ms model  19.9ms rules   2.7ms | sim 1.00 | flagged 0/4
+Husary    112:4     8.1s audio | mel   1.2ms model  28.6ms rules   4.7ms | sim 1.00 | flagged 0/5
+Minshawy  1:1     5.0s audio | mel   0.7ms model  16.7ms rules   4.1ms | sim 1.00 | flagged 0/4
+Minshawy  1:2     5.6s audio | mel   0.8ms model  18.5ms rules   3.9ms | sim 1.00 | flagged 0/4
+Minshawy  1:5     6.2s audio | mel   1.2ms model  20.6ms rules   3.7ms | sim 1.00 | flagged 0/4
+Minshawy  1:7    13.7s audio | mel   1.9ms model  53.8ms rules  15.3ms | sim 0.97 | flagged 0/9
+Minshawy  2:4    16.8s audio | mel   2.6ms model  68.7ms rules  24.9ms | sim 1.00 | flagged 0/12
+Minshawy  112:1     3.2s audio | mel   0.5ms model  11.7ms rules   3.0ms | sim 1.00 | flagged 0/4
+Minshawy  112:2     2.7s audio | mel   0.5ms model  10.1ms rules   1.5ms | sim 1.00 | flagged 0/2
+Minshawy  112:3     3.4s audio | mel   0.6ms model  12.1ms rules   2.7ms | sim 1.00 | flagged 0/4
+Minshawy  112:4     4.7s audio | mel   0.7ms model  16.4ms rules   4.5ms | sim 1.00 | flagged 0/5
+
+false-alarm rate: 0/144 words = 0.0%
+model time per 1 s of audio: median 3.6 ms  (max 4.8)
+similarity to expected ayah on correct recitations: min 0.97
+total per ayah (mel+model+rules): median 25.0 ms
+
+====================================================================== 
+2) SIMULATED mistakes (Husary audio, reference changed in one place)
+======================================================================
+
+✅ caught  حركة: قرأ الحمدُ والمطلوب الحمدَ   (other words flagged: none)
+  ✗ ٱلْحَمْدَ        الحركة: ضمة بدل فتحة
+  ✓ لِلَّهِ          
+  ✓ رَبِّ            
+  ✓ ٱلْعَـٰلَمِينَ   
+
+✅ caught  حركة: قرأ نعبُد والمطلوب نعبِد   (other words flagged: none)
+  ✓ إِيَّاكَ         
+  ✗ نَعْبِدُ         الحركة: ضمة بدل كسرة
+  ✓ وَإِيَّاكَ       
+  ✓ نَسْتَعِينُ      
+
+✅ caught  حرف: قرأ الصمد والمطلوب السمد   (other words flagged: none)
+  ✓ ٱللَّهُ          
+  ✗ ٱلسَّمَدُ        نطقتَ صص بدل سس
+
+✅ caught  همزة: قرأ أحد والمطلوب عحد   (other words flagged: none)
+  ✓ قُلْ             
+  ✓ هُوَ             
+  ✓ ٱللَّهُ          
+  ✗ عَحَدٌ           نطقتَ ء بدل ع
+
+✅ caught  حرف: قرأ يلد والمطلوب يرد   (other words flagged: none)
+  ✓ لَمْ             
+  ✗ يَرِدْ           نطقتَ ل بدل ر
+  ✓ وَلَمْ           
+  ✓ يُولَدْ          
+
+✅ caught  حركة: قرأ أنعمتَ والمطلوب أنعمتُ   (other words flagged: none)
+  ✓ صِرَٰطَ          
+  ✓ ٱلَّذِينَ        
+  ✗ أَنْعَمْتُ       الحركة: فتحة بدل ضمة
+  ✓ عَلَيْهِمْ       
+  ✓ غَيْرِ           
+  ✓ ٱلْمَغْضُوبِ     
+  ✓ عَلَيْهِمْ       
+  ✓ وَلَا            
+  ✓ ٱلضَّآلِّينَ    
+
+--- omission: audio of 112:3 cut in the middle (reciter stopped / forgot the rest)
+  ✓ لَمْ             
+  ✓ يَلِدْ           
+  ✗ وَلَمْ           سقط حرف: ميُۥۥلَدڇ
+  ✗ يُولَدْ          لم تُقرأ هذه الكلمة
+
+simulated mistakes caught: 7/7
+
+--- recording cut while still speaking (timer ran out): last word must NOT be judged
+  ✓ لَمْ             
+  ✓ يَلِدْ           
+  ✓ وَلَمْ           
+  … يُولَدْ          (التسجيل اتقطع قبل ما تكمّل الكلمة)
+cut handled: ✅
+
+====================================================================== 
+3) WRONG ayah + free recitation (find the ayah automatically)
+======================================================================
+
+✅ Husary_001002 checked against 112:1 (sim 0.22, search 13.9 ms)
+⚠️  ده مش النص المطلوب (112:1) — التشابه 22%
+📖 اللي قريته: سورة الفاتحة 1:2
+
+✅ Alafasy_112003 checked against 1:5 (sim 0.11, search 13.4 ms)
+⚠️  ده مش النص المطلوب (1:5) — التشابه 11%
+📖 اللي قريته: سورة الإخلاص 112:3
+
+✅ Minshawy_002004 checked against 1:1 (sim 0.14, search 15.0 ms)
+⚠️  ده مش النص المطلوب (1:1) — التشابه 14%
+📖 اللي قريته: سورة البقرة 2:4
+
+wrong-ayah detected: 3/3   free-recitation ayah found: 27/27

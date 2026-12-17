@@ -1,0 +1,9808 @@
+{
+ "rows": [
+  {
+   "reciter": "Abdul_Basit_Mujawwad_128kbps",
+   "style": "mujawwad",
+   "ayah": "1:1",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 57.10720794741064
+  },
+  {
+   "reciter": "Abdul_Basit_Mujawwad_128kbps",
+   "style": "mujawwad",
+   "ayah": "1:2",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 50.201207981444895
+  },
+  {
+   "reciter": "Abdul_Basit_Mujawwad_128kbps",
+   "style": "mujawwad",
+   "ayah": "1:3",
+   "words": 2,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": false,
+   "ms": 39.710290962830186
+  },
+  {
+   "reciter": "Abdul_Basit_Mujawwad_128kbps",
+   "style": "mujawwad",
+   "ayah": "1:4",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.9,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 34.966041101142764
+  },
+  {
+   "reciter": "Abdul_Basit_Mujawwad_128kbps",
+   "style": "mujawwad",
+   "ayah": "1:5",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 56.377665954642
+  },
+  {
+   "reciter": "Abdul_Basit_Mujawwad_128kbps",
+   "style": "mujawwad",
+   "ayah": "1:6",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 45.15662498306483
+  },
+  {
+   "reciter": "Abdul_Basit_Mujawwad_128kbps",
+   "style": "mujawwad",
+   "ayah": "1:7",
+   "words": 9,
+   "flagged": 1,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 148.26741605065763
+  },
+  {
+   "reciter": "Abdul_Basit_Mujawwad_128kbps",
+   "style": "mujawwad",
+   "ayah": "2:1",
+   "words": 1,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 47.40283405408263
+  },
+  {
+   "reciter": "Abdul_Basit_Mujawwad_128kbps",
+   "style": "mujawwad",
+   "ayah": "2:2",
+   "words": 7,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.9615384615384616,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 105.02229095436633
+  },
+  {
+   "reciter": "Abdul_Basit_Mujawwad_128kbps",
+   "style": "mujawwad",
+   "ayah": "2:5",
+   "words": 8,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 112.21954191569239
+  },
+  {
+   "reciter": "Abdul_Basit_Mujawwad_128kbps",
+   "style": "mujawwad",
+   "ayah": "36:1",
+   "words": 1,
+   "flagged": 1,
+   "flagged_basic": 1,
+   "sim": 0.8,
+   "mismatch": false,
+   "found_ok": false,
+   "ms": 41.01325001101941
+  },
+  {
+   "reciter": "Abdul_Basit_Mujawwad_128kbps",
+   "style": "mujawwad",
+   "ayah": "67:1",
+   "words": 9,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 112.4524159822613
+  },
+  {
+   "reciter": "Abdul_Basit_Mujawwad_128kbps",
+   "style": "mujawwad",
+   "ayah": "97:1",
+   "words": 5,
+   "flagged": 1,
+   "flagged_basic": 0,
+   "sim": 0.9523809523809523,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 69.77149902377278
+  },
+  {
+   "reciter": "Abdul_Basit_Mujawwad_128kbps",
+   "style": "mujawwad",
+   "ayah": "97:2",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 63.061750028282404
+  },
+  {
+   "reciter": "Abdul_Basit_Mujawwad_128kbps",
+   "style": "mujawwad",
+   "ayah": "97:3",
+   "words": 6,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 58.68512496817857
+  },
+  {
+   "reciter": "Abdul_Basit_Mujawwad_128kbps",
+   "style": "mujawwad",
+   "ayah": "97:4",
+   "words": 9,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.9696969696969697,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 122.50295805279166
+  },
+  {
+   "reciter": "Abdul_Basit_Mujawwad_128kbps",
+   "style": "mujawwad",
+   "ayah": "97:5",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 49.63704198598862
+  },
+  {
+   "reciter": "Abdul_Basit_Mujawwad_128kbps",
+   "style": "mujawwad",
+   "ayah": "103:1",
+   "words": 1,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 25.52570798434317
+  },
+  {
+   "reciter": "Abdul_Basit_Mujawwad_128kbps",
+   "style": "mujawwad",
+   "ayah": "103:2",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 48.434542026370764
+  },
+  {
+   "reciter": "Abdul_Basit_Mujawwad_128kbps",
+   "style": "mujawwad",
+   "ayah": "103:3",
+   "words": 9,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 130.8202079962939
+  },
+  {
+   "reciter": "Abdul_Basit_Mujawwad_128kbps",
+   "style": "mujawwad",
+   "ayah": "108:1",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 52.67841590102762
+  },
+  {
+   "reciter": "Abdul_Basit_Mujawwad_128kbps",
+   "style": "mujawwad",
+   "ayah": "108:2",
+   "words": 3,
+   "flagged": 1,
+   "flagged_basic": 1,
+   "sim": 0.9090909090909091,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 44.980417122133076
+  },
+  {
+   "reciter": "Abdul_Basit_Mujawwad_128kbps",
+   "style": "mujawwad",
+   "ayah": "108:3",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 45.05687509663403
+  },
+  {
+   "reciter": "Abdul_Basit_Mujawwad_128kbps",
+   "style": "mujawwad",
+   "ayah": "112:1",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 37.241125013679266
+  },
+  {
+   "reciter": "Abdul_Basit_Mujawwad_128kbps",
+   "style": "mujawwad",
+   "ayah": "112:2",
+   "words": 2,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 27.59645797777921
+  },
+  {
+   "reciter": "Abdul_Basit_Mujawwad_128kbps",
+   "style": "mujawwad",
+   "ayah": "112:3",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 35.25920899119228
+  },
+  {
+   "reciter": "Abdul_Basit_Mujawwad_128kbps",
+   "style": "mujawwad",
+   "ayah": "112:4",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 44.82595808804035
+  },
+  {
+   "reciter": "Abdul_Basit_Mujawwad_128kbps",
+   "style": "mujawwad",
+   "ayah": "113:1",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 38.36962510831654
+  },
+  {
+   "reciter": "Abdul_Basit_Mujawwad_128kbps",
+   "style": "mujawwad",
+   "ayah": "113:2",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 39.791167015209794
+  },
+  {
+   "reciter": "Abdul_Basit_Mujawwad_128kbps",
+   "style": "mujawwad",
+   "ayah": "113:3",
+   "words": 5,
+   "flagged": 1,
+   "flagged_basic": 1,
+   "sim": 0.9375,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 53.882749984040856
+  },
+  {
+   "reciter": "Abdul_Basit_Mujawwad_128kbps",
+   "style": "mujawwad",
+   "ayah": "113:4",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 56.885833968408406
+  },
+  {
+   "reciter": "Abdul_Basit_Mujawwad_128kbps",
+   "style": "mujawwad",
+   "ayah": "113:5",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 53.5006660502404
+  },
+  {
+   "reciter": "Abdul_Basit_Mujawwad_128kbps",
+   "style": "mujawwad",
+   "ayah": "114:1",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 48.82037499919534
+  },
+  {
+   "reciter": "Abdul_Basit_Mujawwad_128kbps",
+   "style": "mujawwad",
+   "ayah": "114:2",
+   "words": 2,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 38.202375057153404
+  },
+  {
+   "reciter": "Abdul_Basit_Mujawwad_128kbps",
+   "style": "mujawwad",
+   "ayah": "114:3",
+   "words": 2,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 36.57695895526558
+  },
+  {
+   "reciter": "Abdul_Basit_Mujawwad_128kbps",
+   "style": "mujawwad",
+   "ayah": "114:4",
+   "words": 4,
+   "flagged": 1,
+   "flagged_basic": 1,
+   "sim": 0.8666666666666667,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 66.31849997211248
+  },
+  {
+   "reciter": "Abdul_Basit_Mujawwad_128kbps",
+   "style": "mujawwad",
+   "ayah": "114:5",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 67.58233299478889
+  },
+  {
+   "reciter": "Abdul_Basit_Mujawwad_128kbps",
+   "style": "mujawwad",
+   "ayah": "114:6",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": false,
+   "ms": 43.58391696587205
+  },
+  {
+   "reciter": "Abdul_Basit_Murattal_64kbps",
+   "style": "murattal",
+   "ayah": "1:1",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 26.8278339644894
+  },
+  {
+   "reciter": "Abdul_Basit_Murattal_64kbps",
+   "style": "murattal",
+   "ayah": "1:2",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 30.03054193686694
+  },
+  {
+   "reciter": "Abdul_Basit_Murattal_64kbps",
+   "style": "murattal",
+   "ayah": "1:3",
+   "words": 2,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": false,
+   "ms": 23.45879189670086
+  },
+  {
+   "reciter": "Abdul_Basit_Murattal_64kbps",
+   "style": "murattal",
+   "ayah": "1:4",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 25.97941702697426
+  },
+  {
+   "reciter": "Abdul_Basit_Murattal_64kbps",
+   "style": "murattal",
+   "ayah": "1:5",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 30.712999985553324
+  },
+  {
+   "reciter": "Abdul_Basit_Murattal_64kbps",
+   "style": "murattal",
+   "ayah": "1:6",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 27.347958995960653
+  },
+  {
+   "reciter": "Abdul_Basit_Murattal_64kbps",
+   "style": "murattal",
+   "ayah": "1:7",
+   "words": 9,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 76.29729202017188
+  },
+  {
+   "reciter": "Abdul_Basit_Murattal_64kbps",
+   "style": "murattal",
+   "ayah": "2:1",
+   "words": 1,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 36.709708045236766
+  },
+  {
+   "reciter": "Abdul_Basit_Murattal_64kbps",
+   "style": "murattal",
+   "ayah": "2:2",
+   "words": 7,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.9615384615384616,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 49.592250026762486
+  },
+  {
+   "reciter": "Abdul_Basit_Murattal_64kbps",
+   "style": "murattal",
+   "ayah": "2:5",
+   "words": 8,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 63.334958045743406
+  },
+  {
+   "reciter": "Abdul_Basit_Murattal_64kbps",
+   "style": "murattal",
+   "ayah": "36:1",
+   "words": 1,
+   "flagged": 1,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 22.868082975037396
+  },
+  {
+   "reciter": "Abdul_Basit_Murattal_64kbps",
+   "style": "murattal",
+   "ayah": "67:1",
+   "words": 9,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 63.14149987883866
+  },
+  {
+   "reciter": "Abdul_Basit_Murattal_64kbps",
+   "style": "murattal",
+   "ayah": "67:2",
+   "words": 11,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.9795918367346939,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 103.04179193917662
+  },
+  {
+   "reciter": "Abdul_Basit_Murattal_64kbps",
+   "style": "murattal",
+   "ayah": "97:1",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 44.01733307167888
+  },
+  {
+   "reciter": "Abdul_Basit_Murattal_64kbps",
+   "style": "murattal",
+   "ayah": "97:2",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 32.639540964737535
+  },
+  {
+   "reciter": "Abdul_Basit_Murattal_64kbps",
+   "style": "murattal",
+   "ayah": "97:3",
+   "words": 6,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 32.71783306263387
+  },
+  {
+   "reciter": "Abdul_Basit_Murattal_64kbps",
+   "style": "murattal",
+   "ayah": "97:4",
+   "words": 9,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.9696969696969697,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 66.13866693805903
+  },
+  {
+   "reciter": "Abdul_Basit_Murattal_64kbps",
+   "style": "murattal",
+   "ayah": "97:5",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 29.10604199860245
+  },
+  {
+   "reciter": "Abdul_Basit_Murattal_64kbps",
+   "style": "murattal",
+   "ayah": "103:1",
+   "words": 1,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 16.140084015205503
+  },
+  {
+   "reciter": "Abdul_Basit_Murattal_64kbps",
+   "style": "murattal",
+   "ayah": "103:2",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 31.328750075772405
+  },
+  {
+   "reciter": "Abdul_Basit_Murattal_64kbps",
+   "style": "murattal",
+   "ayah": "103:3",
+   "words": 9,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 66.39754108618945
+  },
+  {
+   "reciter": "Abdul_Basit_Murattal_64kbps",
+   "style": "murattal",
+   "ayah": "108:1",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 30.81466699950397
+  },
+  {
+   "reciter": "Abdul_Basit_Murattal_64kbps",
+   "style": "murattal",
+   "ayah": "108:2",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 22.706416086293757
+  },
+  {
+   "reciter": "Abdul_Basit_Murattal_64kbps",
+   "style": "murattal",
+   "ayah": "108:3",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 26.298583019524813
+  },
+  {
+   "reciter": "Abdul_Basit_Murattal_64kbps",
+   "style": "murattal",
+   "ayah": "112:1",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 21.702083060517907
+  },
+  {
+   "reciter": "Abdul_Basit_Murattal_64kbps",
+   "style": "murattal",
+   "ayah": "112:2",
+   "words": 2,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 19.402998965233564
+  },
+  {
+   "reciter": "Abdul_Basit_Murattal_64kbps",
+   "style": "murattal",
+   "ayah": "112:3",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 22.291375091299415
+  },
+  {
+   "reciter": "Abdul_Basit_Murattal_64kbps",
+   "style": "murattal",
+   "ayah": "112:4",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 27.027209056541324
+  },
+  {
+   "reciter": "Abdul_Basit_Murattal_64kbps",
+   "style": "murattal",
+   "ayah": "113:1",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 25.251874118112028
+  },
+  {
+   "reciter": "Abdul_Basit_Murattal_64kbps",
+   "style": "murattal",
+   "ayah": "113:2",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 22.988582961261272
+  },
+  {
+   "reciter": "Abdul_Basit_Murattal_64kbps",
+   "style": "murattal",
+   "ayah": "113:3",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 29.667373979464173
+  },
+  {
+   "reciter": "Abdul_Basit_Murattal_64kbps",
+   "style": "murattal",
+   "ayah": "113:4",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 34.06899992842227
+  },
+  {
+   "reciter": "Abdul_Basit_Murattal_64kbps",
+   "style": "murattal",
+   "ayah": "113:5",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 29.271208099089563
+  },
+  {
+   "reciter": "Abdul_Basit_Murattal_64kbps",
+   "style": "murattal",
+   "ayah": "114:1",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 28.674541972577572
+  },
+  {
+   "reciter": "Abdul_Basit_Murattal_64kbps",
+   "style": "murattal",
+   "ayah": "114:2",
+   "words": 2,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 21.244999952614307
+  },
+  {
+   "reciter": "Abdul_Basit_Murattal_64kbps",
+   "style": "murattal",
+   "ayah": "114:3",
+   "words": 2,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 21.467998973093927
+  },
+  {
+   "reciter": "Abdul_Basit_Murattal_64kbps",
+   "style": "murattal",
+   "ayah": "114:4",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 32.43158315308392
+  },
+  {
+   "reciter": "Abdul_Basit_Murattal_64kbps",
+   "style": "murattal",
+   "ayah": "114:5",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 35.16266692895442
+  },
+  {
+   "reciter": "Abdul_Basit_Murattal_64kbps",
+   "style": "murattal",
+   "ayah": "114:6",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": false,
+   "ms": 27.793332934379578
+  },
+  {
+   "reciter": "Abdurrahmaan_As-Sudais_64kbps",
+   "style": "murattal",
+   "ayah": "1:1",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 22.721458110027015
+  },
+  {
+   "reciter": "Abdurrahmaan_As-Sudais_64kbps",
+   "style": "murattal",
+   "ayah": "1:2",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 27.280541020445526
+  },
+  {
+   "reciter": "Abdurrahmaan_As-Sudais_64kbps",
+   "style": "murattal",
+   "ayah": "1:3",
+   "words": 2,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": false,
+   "ms": 19.900665967725217
+  },
+  {
+   "reciter": "Abdurrahmaan_As-Sudais_64kbps",
+   "style": "murattal",
+   "ayah": "1:4",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.9,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 22.809165995568037
+  },
+  {
+   "reciter": "Abdurrahmaan_As-Sudais_64kbps",
+   "style": "murattal",
+   "ayah": "1:5",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 29.506125138141215
+  },
+  {
+   "reciter": "Abdurrahmaan_As-Sudais_64kbps",
+   "style": "murattal",
+   "ayah": "1:6",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 24.886625004000962
+  },
+  {
+   "reciter": "Abdurrahmaan_As-Sudais_64kbps",
+   "style": "murattal",
+   "ayah": "1:7",
+   "words": 9,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 69.30175004526973
+  },
+  {
+   "reciter": "Abdurrahmaan_As-Sudais_64kbps",
+   "style": "murattal",
+   "ayah": "2:1",
+   "words": 1,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 34.00174900889397
+  },
+  {
+   "reciter": "Abdurrahmaan_As-Sudais_64kbps",
+   "style": "murattal",
+   "ayah": "2:2",
+   "words": 7,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 40.526082972064614
+  },
+  {
+   "reciter": "Abdurrahmaan_As-Sudais_64kbps",
+   "style": "murattal",
+   "ayah": "2:5",
+   "words": 8,
+   "flagged": 1,
+   "flagged_basic": 1,
+   "sim": 0.9,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 57.396083837375045
+  },
+  {
+   "reciter": "Abdurrahmaan_As-Sudais_64kbps",
+   "style": "murattal",
+   "ayah": "36:1",
+   "words": 1,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.8,
+   "mismatch": false,
+   "found_ok": false,
+   "ms": 21.323083085007966
+  },
+  {
+   "reciter": "Abdurrahmaan_As-Sudais_64kbps",
+   "style": "murattal",
+   "ayah": "67:1",
+   "words": 9,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 49.947959021665156
+  },
+  {
+   "reciter": "Abdurrahmaan_As-Sudais_64kbps",
+   "style": "murattal",
+   "ayah": "67:2",
+   "words": 11,
+   "flagged": 1,
+   "flagged_basic": 0,
+   "sim": 0.9795918367346939,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 82.71808305289596
+  },
+  {
+   "reciter": "Abdurrahmaan_As-Sudais_64kbps",
+   "style": "murattal",
+   "ayah": "97:1",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 30.470625031739473
+  },
+  {
+   "reciter": "Abdurrahmaan_As-Sudais_64kbps",
+   "style": "murattal",
+   "ayah": "97:2",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 26.80316602345556
+  },
+  {
+   "reciter": "Abdurrahmaan_As-Sudais_64kbps",
+   "style": "murattal",
+   "ayah": "97:3",
+   "words": 6,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 29.2303329333663
+  },
+  {
+   "reciter": "Abdurrahmaan_As-Sudais_64kbps",
+   "style": "murattal",
+   "ayah": "97:4",
+   "words": 9,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 56.25779100228101
+  },
+  {
+   "reciter": "Abdurrahmaan_As-Sudais_64kbps",
+   "style": "murattal",
+   "ayah": "97:5",
+   "words": 5,
+   "flagged": 2,
+   "flagged_basic": 1,
+   "sim": 0.9,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 32.05462510231882
+  },
+  {
+   "reciter": "Abdurrahmaan_As-Sudais_64kbps",
+   "style": "murattal",
+   "ayah": "103:1",
+   "words": 1,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 13.47937504760921
+  },
+  {
+   "reciter": "Abdurrahmaan_As-Sudais_64kbps",
+   "style": "murattal",
+   "ayah": "103:2",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 24.064708035439253
+  },
+  {
+   "reciter": "Abdurrahmaan_As-Sudais_64kbps",
+   "style": "murattal",
+   "ayah": "103:3",
+   "words": 13,
+   "flagged": 2,
+   "flagged_basic": 1,
+   "sim": 0.6507936507936508,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 105.11695791501552
+  },
+  {
+   "reciter": "Abdurrahmaan_As-Sudais_64kbps",
+   "style": "murattal",
+   "ayah": "108:1",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.9333333333333333,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 27.228791965171695
+  },
+  {
+   "reciter": "Abdurrahmaan_As-Sudais_64kbps",
+   "style": "murattal",
+   "ayah": "108:2",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 21.60004200413823
+  },
+  {
+   "reciter": "Abdurrahmaan_As-Sudais_64kbps",
+   "style": "murattal",
+   "ayah": "108:3",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 28.436708031222224
+  },
+  {
+   "reciter": "Abdurrahmaan_As-Sudais_64kbps",
+   "style": "murattal",
+   "ayah": "112:1",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 21.15820802282542
+  },
+  {
+   "reciter": "Abdurrahmaan_As-Sudais_64kbps",
+   "style": "murattal",
+   "ayah": "112:2",
+   "words": 2,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 18.50862498395145
+  },
+  {
+   "reciter": "Abdurrahmaan_As-Sudais_64kbps",
+   "style": "murattal",
+   "ayah": "112:3",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 20.04850097000599
+  },
+  {
+   "reciter": "Abdurrahmaan_As-Sudais_64kbps",
+   "style": "murattal",
+   "ayah": "112:4",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 27.47754193842411
+  },
+  {
+   "reciter": "Abdurrahmaan_As-Sudais_64kbps",
+   "style": "murattal",
+   "ayah": "113:1",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 22.137916064821184
+  },
+  {
+   "reciter": "Abdurrahmaan_As-Sudais_64kbps",
+   "style": "murattal",
+   "ayah": "113:2",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 20.26820811443031
+  },
+  {
+   "reciter": "Abdurrahmaan_As-Sudais_64kbps",
+   "style": "murattal",
+   "ayah": "113:3",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 26.841582963243127
+  },
+  {
+   "reciter": "Abdurrahmaan_As-Sudais_64kbps",
+   "style": "murattal",
+   "ayah": "113:4",
+   "words": 5,
+   "flagged": 1,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 30.983207980170846
+  },
+  {
+   "reciter": "Abdurrahmaan_As-Sudais_64kbps",
+   "style": "murattal",
+   "ayah": "113:5",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.9411764705882353,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 32.21854194998741
+  },
+  {
+   "reciter": "Abdurrahmaan_As-Sudais_64kbps",
+   "style": "murattal",
+   "ayah": "114:1",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 22.943208925426006
+  },
+  {
+   "reciter": "Abdurrahmaan_As-Sudais_64kbps",
+   "style": "murattal",
+   "ayah": "114:2",
+   "words": 2,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 17.10329100023955
+  },
+  {
+   "reciter": "Abdurrahmaan_As-Sudais_64kbps",
+   "style": "murattal",
+   "ayah": "114:3",
+   "words": 2,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 20.73029102757573
+  },
+  {
+   "reciter": "Abdurrahmaan_As-Sudais_64kbps",
+   "style": "murattal",
+   "ayah": "114:4",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 32.1418329840526
+  },
+  {
+   "reciter": "Abdurrahmaan_As-Sudais_64kbps",
+   "style": "murattal",
+   "ayah": "114:5",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 31.15499997511506
+  },
+  {
+   "reciter": "Abdurrahmaan_As-Sudais_64kbps",
+   "style": "murattal",
+   "ayah": "114:6",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": false,
+   "ms": 30.74866603128612
+  },
+  {
+   "reciter": "Alafasy_64kbps",
+   "style": "murattal",
+   "ayah": "1:1",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 33.32512499764562
+  },
+  {
+   "reciter": "Alafasy_64kbps",
+   "style": "murattal",
+   "ayah": "1:2",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 30.457332846708596
+  },
+  {
+   "reciter": "Alafasy_64kbps",
+   "style": "murattal",
+   "ayah": "1:3",
+   "words": 2,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": false,
+   "ms": 24.990624864585698
+  },
+  {
+   "reciter": "Alafasy_64kbps",
+   "style": "murattal",
+   "ayah": "1:4",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 26.313625974580646
+  },
+  {
+   "reciter": "Alafasy_64kbps",
+   "style": "murattal",
+   "ayah": "1:5",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 35.12287396006286
+  },
+  {
+   "reciter": "Alafasy_64kbps",
+   "style": "murattal",
+   "ayah": "1:6",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 29.633000027388334
+  },
+  {
+   "reciter": "Alafasy_64kbps",
+   "style": "murattal",
+   "ayah": "1:7",
+   "words": 9,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 75.99449984263629
+  },
+  {
+   "reciter": "Alafasy_64kbps",
+   "style": "murattal",
+   "ayah": "2:1",
+   "words": 1,
+   "flagged": 1,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 36.1947501078248
+  },
+  {
+   "reciter": "Alafasy_64kbps",
+   "style": "murattal",
+   "ayah": "2:2",
+   "words": 7,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.9615384615384616,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 50.55287491995841
+  },
+  {
+   "reciter": "Alafasy_64kbps",
+   "style": "murattal",
+   "ayah": "2:5",
+   "words": 8,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 63.98762506432831
+  },
+  {
+   "reciter": "Alafasy_64kbps",
+   "style": "murattal",
+   "ayah": "36:1",
+   "words": 1,
+   "flagged": 1,
+   "flagged_basic": 1,
+   "sim": 0.8,
+   "mismatch": false,
+   "found_ok": false,
+   "ms": 25.90104192495346
+  },
+  {
+   "reciter": "Alafasy_64kbps",
+   "style": "murattal",
+   "ayah": "67:1",
+   "words": 9,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 62.306958017870784
+  },
+  {
+   "reciter": "Alafasy_64kbps",
+   "style": "murattal",
+   "ayah": "67:2",
+   "words": 11,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.9795918367346939,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 93.21237495169044
+  },
+  {
+   "reciter": "Alafasy_64kbps",
+   "style": "murattal",
+   "ayah": "97:1",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.95,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 41.26858292147517
+  },
+  {
+   "reciter": "Alafasy_64kbps",
+   "style": "murattal",
+   "ayah": "97:2",
+   "words": 5,
+   "flagged": 1,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 32.95037604402751
+  },
+  {
+   "reciter": "Alafasy_64kbps",
+   "style": "murattal",
+   "ayah": "97:3",
+   "words": 6,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 32.20412402879447
+  },
+  {
+   "reciter": "Alafasy_64kbps",
+   "style": "murattal",
+   "ayah": "97:4",
+   "words": 9,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 63.74762405175716
+  },
+  {
+   "reciter": "Alafasy_64kbps",
+   "style": "murattal",
+   "ayah": "97:5",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 30.488583957776427
+  },
+  {
+   "reciter": "Alafasy_64kbps",
+   "style": "murattal",
+   "ayah": "103:1",
+   "words": 1,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 14.94537596590817
+  },
+  {
+   "reciter": "Alafasy_64kbps",
+   "style": "murattal",
+   "ayah": "103:2",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 31.137501006014645
+  },
+  {
+   "reciter": "Alafasy_64kbps",
+   "style": "murattal",
+   "ayah": "103:3",
+   "words": 9,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 75.8840829366818
+  },
+  {
+   "reciter": "Alafasy_64kbps",
+   "style": "murattal",
+   "ayah": "108:1",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.9333333333333333,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 33.95216690842062
+  },
+  {
+   "reciter": "Alafasy_64kbps",
+   "style": "murattal",
+   "ayah": "108:2",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 21.91749995108694
+  },
+  {
+   "reciter": "Alafasy_64kbps",
+   "style": "murattal",
+   "ayah": "108:3",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 28.534456971101463
+  },
+  {
+   "reciter": "Alafasy_64kbps",
+   "style": "murattal",
+   "ayah": "112:1",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 20.70624998304993
+  },
+  {
+   "reciter": "Alafasy_64kbps",
+   "style": "murattal",
+   "ayah": "112:2",
+   "words": 2,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 22.441291948780417
+  },
+  {
+   "reciter": "Alafasy_64kbps",
+   "style": "murattal",
+   "ayah": "112:3",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 20.72358306031674
+  },
+  {
+   "reciter": "Alafasy_64kbps",
+   "style": "murattal",
+   "ayah": "112:4",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 28.611915884539485
+  },
+  {
+   "reciter": "Alafasy_64kbps",
+   "style": "murattal",
+   "ayah": "113:1",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 22.807874949648976
+  },
+  {
+   "reciter": "Alafasy_64kbps",
+   "style": "murattal",
+   "ayah": "113:2",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 22.525207954458892
+  },
+  {
+   "reciter": "Alafasy_64kbps",
+   "style": "murattal",
+   "ayah": "113:3",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 29.244208126328886
+  },
+  {
+   "reciter": "Alafasy_64kbps",
+   "style": "murattal",
+   "ayah": "113:4",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 34.4531669979915
+  },
+  {
+   "reciter": "Alafasy_64kbps",
+   "style": "murattal",
+   "ayah": "113:5",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 31.338291009888053
+  },
+  {
+   "reciter": "Alafasy_64kbps",
+   "style": "murattal",
+   "ayah": "114:1",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 32.06837398465723
+  },
+  {
+   "reciter": "Alafasy_64kbps",
+   "style": "murattal",
+   "ayah": "114:2",
+   "words": 2,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 27.2910000057891
+  },
+  {
+   "reciter": "Alafasy_64kbps",
+   "style": "murattal",
+   "ayah": "114:3",
+   "words": 2,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 27.899499982595444
+  },
+  {
+   "reciter": "Alafasy_64kbps",
+   "style": "murattal",
+   "ayah": "114:4",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 39.680292014963925
+  },
+  {
+   "reciter": "Alafasy_64kbps",
+   "style": "murattal",
+   "ayah": "114:5",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 41.080417111516
+  },
+  {
+   "reciter": "Alafasy_64kbps",
+   "style": "murattal",
+   "ayah": "114:6",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": false,
+   "ms": 39.832458016462624
+  },
+  {
+   "reciter": "Ali_Jaber_64kbps",
+   "style": "murattal",
+   "ayah": "1:1",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 64.95529203675687
+  },
+  {
+   "reciter": "Ali_Jaber_64kbps",
+   "style": "murattal",
+   "ayah": "1:2",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 34.8267910303548
+  },
+  {
+   "reciter": "Ali_Jaber_64kbps",
+   "style": "murattal",
+   "ayah": "1:3",
+   "words": 2,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": false,
+   "ms": 27.497208095155656
+  },
+  {
+   "reciter": "Ali_Jaber_64kbps",
+   "style": "murattal",
+   "ayah": "1:4",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 25.495541864074767
+  },
+  {
+   "reciter": "Ali_Jaber_64kbps",
+   "style": "murattal",
+   "ayah": "1:5",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 39.84970902092755
+  },
+  {
+   "reciter": "Ali_Jaber_64kbps",
+   "style": "murattal",
+   "ayah": "1:6",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 33.62804197240621
+  },
+  {
+   "reciter": "Ali_Jaber_64kbps",
+   "style": "murattal",
+   "ayah": "1:7",
+   "words": 9,
+   "flagged": 1,
+   "flagged_basic": 1,
+   "sim": 0.9743589743589743,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 96.72495792619884
+  },
+  {
+   "reciter": "Ali_Jaber_64kbps",
+   "style": "murattal",
+   "ayah": "2:1",
+   "words": 1,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 43.5195000609383
+  },
+  {
+   "reciter": "Ali_Jaber_64kbps",
+   "style": "murattal",
+   "ayah": "2:2",
+   "words": 7,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 49.77908299770206
+  },
+  {
+   "reciter": "Ali_Jaber_64kbps",
+   "style": "murattal",
+   "ayah": "2:5",
+   "words": 8,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 78.17108393646777
+  },
+  {
+   "reciter": "Ali_Jaber_64kbps",
+   "style": "murattal",
+   "ayah": "36:1",
+   "words": 1,
+   "flagged": 1,
+   "flagged_basic": 1,
+   "sim": 0.8,
+   "mismatch": false,
+   "found_ok": false,
+   "ms": 24.460625019855797
+  },
+  {
+   "reciter": "Ali_Jaber_64kbps",
+   "style": "murattal",
+   "ayah": "67:1",
+   "words": 9,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.96875,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 52.13770898990333
+  },
+  {
+   "reciter": "Ali_Jaber_64kbps",
+   "style": "murattal",
+   "ayah": "67:2",
+   "words": 11,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 79.22850013710558
+  },
+  {
+   "reciter": "Ali_Jaber_64kbps",
+   "style": "murattal",
+   "ayah": "97:1",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 33.46945904195309
+  },
+  {
+   "reciter": "Ali_Jaber_64kbps",
+   "style": "murattal",
+   "ayah": "97:2",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 27.59499999228865
+  },
+  {
+   "reciter": "Ali_Jaber_64kbps",
+   "style": "murattal",
+   "ayah": "97:3",
+   "words": 6,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 32.3034169850871
+  },
+  {
+   "reciter": "Ali_Jaber_64kbps",
+   "style": "murattal",
+   "ayah": "97:4",
+   "words": 9,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 57.03541706316173
+  },
+  {
+   "reciter": "Ali_Jaber_64kbps",
+   "style": "murattal",
+   "ayah": "97:5",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.9444444444444444,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 29.231499996967614
+  },
+  {
+   "reciter": "Ali_Jaber_64kbps",
+   "style": "murattal",
+   "ayah": "103:1",
+   "words": 1,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 14.774333918467164
+  },
+  {
+   "reciter": "Ali_Jaber_64kbps",
+   "style": "murattal",
+   "ayah": "103:2",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 27.614957885816693
+  },
+  {
+   "reciter": "Ali_Jaber_64kbps",
+   "style": "murattal",
+   "ayah": "103:3",
+   "words": 9,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.975609756097561,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 66.21350010391325
+  },
+  {
+   "reciter": "Ali_Jaber_64kbps",
+   "style": "murattal",
+   "ayah": "108:1",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.8666666666666667,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 28.309333021752536
+  },
+  {
+   "reciter": "Ali_Jaber_64kbps",
+   "style": "murattal",
+   "ayah": "108:2",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 21.558124921284616
+  },
+  {
+   "reciter": "Ali_Jaber_64kbps",
+   "style": "murattal",
+   "ayah": "108:3",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 27.849916135892272
+  },
+  {
+   "reciter": "Ali_Jaber_64kbps",
+   "style": "murattal",
+   "ayah": "112:1",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 21.752126049250364
+  },
+  {
+   "reciter": "Ali_Jaber_64kbps",
+   "style": "murattal",
+   "ayah": "112:2",
+   "words": 2,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 19.106874940916896
+  },
+  {
+   "reciter": "Ali_Jaber_64kbps",
+   "style": "murattal",
+   "ayah": "112:3",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 22.066625067964196
+  },
+  {
+   "reciter": "Ali_Jaber_64kbps",
+   "style": "murattal",
+   "ayah": "112:4",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 27.489917119964957
+  },
+  {
+   "reciter": "Ali_Jaber_64kbps",
+   "style": "murattal",
+   "ayah": "113:1",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 23.625125060789287
+  },
+  {
+   "reciter": "Ali_Jaber_64kbps",
+   "style": "murattal",
+   "ayah": "113:2",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 21.906500100158155
+  },
+  {
+   "reciter": "Ali_Jaber_64kbps",
+   "style": "murattal",
+   "ayah": "113:3",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 28.753665974363685
+  },
+  {
+   "reciter": "Ali_Jaber_64kbps",
+   "style": "murattal",
+   "ayah": "113:4",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 33.17583410535008
+  },
+  {
+   "reciter": "Ali_Jaber_64kbps",
+   "style": "murattal",
+   "ayah": "113:5",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 31.500250101089478
+  },
+  {
+   "reciter": "Ali_Jaber_64kbps",
+   "style": "murattal",
+   "ayah": "114:1",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 28.80262490361929
+  },
+  {
+   "reciter": "Ali_Jaber_64kbps",
+   "style": "murattal",
+   "ayah": "114:2",
+   "words": 2,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 22.467082948423922
+  },
+  {
+   "reciter": "Ali_Jaber_64kbps",
+   "style": "murattal",
+   "ayah": "114:3",
+   "words": 2,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 22.246041102334857
+  },
+  {
+   "reciter": "Ali_Jaber_64kbps",
+   "style": "murattal",
+   "ayah": "114:4",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 33.05608395021409
+  },
+  {
+   "reciter": "Ali_Jaber_64kbps",
+   "style": "murattal",
+   "ayah": "114:5",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 34.456207882612944
+  },
+  {
+   "reciter": "Ali_Jaber_64kbps",
+   "style": "murattal",
+   "ayah": "114:6",
+   "words": 0,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.47619047619047616,
+   "mismatch": true,
+   "found_ok": false,
+   "ms": 35.26995796710253
+  },
+  {
+   "reciter": "Ayman_Sowaid_64kbps",
+   "style": "murattal",
+   "ayah": "1:1",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 34.82170798815787
+  },
+  {
+   "reciter": "Ayman_Sowaid_64kbps",
+   "style": "murattal",
+   "ayah": "1:2",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 35.84391716867685
+  },
+  {
+   "reciter": "Ayman_Sowaid_64kbps",
+   "style": "murattal",
+   "ayah": "1:3",
+   "words": 2,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": false,
+   "ms": 26.123292045667768
+  },
+  {
+   "reciter": "Ayman_Sowaid_64kbps",
+   "style": "murattal",
+   "ayah": "1:4",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 26.97174984496087
+  },
+  {
+   "reciter": "Ayman_Sowaid_64kbps",
+   "style": "murattal",
+   "ayah": "1:5",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 37.42012509610504
+  },
+  {
+   "reciter": "Ayman_Sowaid_64kbps",
+   "style": "murattal",
+   "ayah": "1:6",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 31.697583966888487
+  },
+  {
+   "reciter": "Ayman_Sowaid_64kbps",
+   "style": "murattal",
+   "ayah": "1:7",
+   "words": 9,
+   "flagged": 1,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 100.49320897087455
+  },
+  {
+   "reciter": "Ayman_Sowaid_64kbps",
+   "style": "murattal",
+   "ayah": "2:1",
+   "words": 1,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 34.236582927405834
+  },
+  {
+   "reciter": "Ayman_Sowaid_64kbps",
+   "style": "murattal",
+   "ayah": "2:2",
+   "words": 7,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.9615384615384616,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 59.58999996073544
+  },
+  {
+   "reciter": "Ayman_Sowaid_64kbps",
+   "style": "murattal",
+   "ayah": "2:5",
+   "words": 8,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 74.66174999717623
+  },
+  {
+   "reciter": "Ayman_Sowaid_64kbps",
+   "style": "murattal",
+   "ayah": "36:1",
+   "words": 1,
+   "flagged": 1,
+   "flagged_basic": 1,
+   "sim": 0.6,
+   "mismatch": false,
+   "found_ok": false,
+   "ms": 25.294958031736314
+  },
+  {
+   "reciter": "Ayman_Sowaid_64kbps",
+   "style": "murattal",
+   "ayah": "67:1",
+   "words": 9,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 69.48154093697667
+  },
+  {
+   "reciter": "Ayman_Sowaid_64kbps",
+   "style": "murattal",
+   "ayah": "67:2",
+   "words": 11,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.96,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 123.22004197631031
+  },
+  {
+   "reciter": "Ayman_Sowaid_64kbps",
+   "style": "murattal",
+   "ayah": "97:1",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 47.82058298587799
+  },
+  {
+   "reciter": "Ayman_Sowaid_64kbps",
+   "style": "murattal",
+   "ayah": "97:2",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 40.31145805492997
+  },
+  {
+   "reciter": "Ayman_Sowaid_64kbps",
+   "style": "murattal",
+   "ayah": "97:3",
+   "words": 6,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 42.897708946838975
+  },
+  {
+   "reciter": "Ayman_Sowaid_64kbps",
+   "style": "murattal",
+   "ayah": "97:4",
+   "words": 9,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 82.2292499942705
+  },
+  {
+   "reciter": "Ayman_Sowaid_64kbps",
+   "style": "murattal",
+   "ayah": "97:5",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 34.442208125256
+  },
+  {
+   "reciter": "Ayman_Sowaid_64kbps",
+   "style": "murattal",
+   "ayah": "103:1",
+   "words": 1,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 16.39254088513553
+  },
+  {
+   "reciter": "Ayman_Sowaid_64kbps",
+   "style": "murattal",
+   "ayah": "103:2",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 35.47187405638397
+  },
+  {
+   "reciter": "Ayman_Sowaid_64kbps",
+   "style": "murattal",
+   "ayah": "103:3",
+   "words": 9,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 86.96079102810472
+  },
+  {
+   "reciter": "Ayman_Sowaid_64kbps",
+   "style": "murattal",
+   "ayah": "108:1",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 33.48670795094222
+  },
+  {
+   "reciter": "Ayman_Sowaid_64kbps",
+   "style": "murattal",
+   "ayah": "108:2",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 23.90054101124406
+  },
+  {
+   "reciter": "Ayman_Sowaid_64kbps",
+   "style": "murattal",
+   "ayah": "108:3",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 29.471750021912158
+  },
+  {
+   "reciter": "Ayman_Sowaid_64kbps",
+   "style": "murattal",
+   "ayah": "112:1",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 23.977792006917298
+  },
+  {
+   "reciter": "Ayman_Sowaid_64kbps",
+   "style": "murattal",
+   "ayah": "112:2",
+   "words": 2,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 22.714999970048666
+  },
+  {
+   "reciter": "Ayman_Sowaid_64kbps",
+   "style": "murattal",
+   "ayah": "112:3",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 26.841416023671627
+  },
+  {
+   "reciter": "Ayman_Sowaid_64kbps",
+   "style": "murattal",
+   "ayah": "112:4",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 31.406166963279247
+  },
+  {
+   "reciter": "Ayman_Sowaid_64kbps",
+   "style": "murattal",
+   "ayah": "113:1",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 29.218583018518984
+  },
+  {
+   "reciter": "Ayman_Sowaid_64kbps",
+   "style": "murattal",
+   "ayah": "113:2",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 28.239374980330467
+  },
+  {
+   "reciter": "Ayman_Sowaid_64kbps",
+   "style": "murattal",
+   "ayah": "113:3",
+   "words": 5,
+   "flagged": 1,
+   "flagged_basic": 1,
+   "sim": 0.9411764705882353,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 35.49583291169256
+  },
+  {
+   "reciter": "Ayman_Sowaid_64kbps",
+   "style": "murattal",
+   "ayah": "113:4",
+   "words": 5,
+   "flagged": 2,
+   "flagged_basic": 2,
+   "sim": 0.875,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 38.86724996846169
+  },
+  {
+   "reciter": "Ayman_Sowaid_64kbps",
+   "style": "murattal",
+   "ayah": "113:5",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 36.17895802017301
+  },
+  {
+   "reciter": "Ayman_Sowaid_64kbps",
+   "style": "murattal",
+   "ayah": "114:1",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 36.99154104106128
+  },
+  {
+   "reciter": "Ayman_Sowaid_64kbps",
+   "style": "murattal",
+   "ayah": "114:2",
+   "words": 2,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 25.161750032566488
+  },
+  {
+   "reciter": "Ayman_Sowaid_64kbps",
+   "style": "murattal",
+   "ayah": "114:3",
+   "words": 2,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.8571428571428572,
+   "mismatch": false,
+   "found_ok": false,
+   "ms": 30.342416954226792
+  },
+  {
+   "reciter": "Ayman_Sowaid_64kbps",
+   "style": "murattal",
+   "ayah": "114:4",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.9375,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 42.00825106818229
+  },
+  {
+   "reciter": "Ayman_Sowaid_64kbps",
+   "style": "murattal",
+   "ayah": "114:5",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 46.0119170602411
+  },
+  {
+   "reciter": "Ayman_Sowaid_64kbps",
+   "style": "murattal",
+   "ayah": "114:6",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": false,
+   "ms": 35.81974992994219
+  },
+  {
+   "reciter": "Hudhaify_64kbps",
+   "style": "murattal",
+   "ayah": "1:1",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 35.92312417458743
+  },
+  {
+   "reciter": "Hudhaify_64kbps",
+   "style": "murattal",
+   "ayah": "1:2",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 33.854750101454556
+  },
+  {
+   "reciter": "Hudhaify_64kbps",
+   "style": "murattal",
+   "ayah": "1:3",
+   "words": 2,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": false,
+   "ms": 29.913250007666647
+  },
+  {
+   "reciter": "Hudhaify_64kbps",
+   "style": "murattal",
+   "ayah": "1:4",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 29.612623970024288
+  },
+  {
+   "reciter": "Hudhaify_64kbps",
+   "style": "murattal",
+   "ayah": "1:5",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.9473684210526316,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 37.4388339696452
+  },
+  {
+   "reciter": "Hudhaify_64kbps",
+   "style": "murattal",
+   "ayah": "1:6",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 30.712624895386398
+  },
+  {
+   "reciter": "Hudhaify_64kbps",
+   "style": "murattal",
+   "ayah": "1:7",
+   "words": 9,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 85.82050004042685
+  },
+  {
+   "reciter": "Hudhaify_64kbps",
+   "style": "murattal",
+   "ayah": "2:1",
+   "words": 1,
+   "flagged": 1,
+   "flagged_basic": 1,
+   "sim": 0.875,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 45.52716703619808
+  },
+  {
+   "reciter": "Hudhaify_64kbps",
+   "style": "murattal",
+   "ayah": "2:2",
+   "words": 7,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.9615384615384616,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 60.84674992598593
+  },
+  {
+   "reciter": "Hudhaify_64kbps",
+   "style": "murattal",
+   "ayah": "2:5",
+   "words": 8,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 75.92591596767306
+  },
+  {
+   "reciter": "Hudhaify_64kbps",
+   "style": "murattal",
+   "ayah": "36:1",
+   "words": 1,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.6,
+   "mismatch": false,
+   "found_ok": false,
+   "ms": 28.413582011125982
+  },
+  {
+   "reciter": "Hudhaify_64kbps",
+   "style": "murattal",
+   "ayah": "67:1",
+   "words": 9,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 60.064165969379246
+  },
+  {
+   "reciter": "Hudhaify_64kbps",
+   "style": "murattal",
+   "ayah": "67:2",
+   "words": 11,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.9795918367346939,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 87.18729193788022
+  },
+  {
+   "reciter": "Hudhaify_64kbps",
+   "style": "murattal",
+   "ayah": "97:1",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 42.802834068425
+  },
+  {
+   "reciter": "Hudhaify_64kbps",
+   "style": "murattal",
+   "ayah": "97:2",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 34.20445800293237
+  },
+  {
+   "reciter": "Hudhaify_64kbps",
+   "style": "murattal",
+   "ayah": "97:3",
+   "words": 6,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.9473684210526316,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 32.69412403460592
+  },
+  {
+   "reciter": "Hudhaify_64kbps",
+   "style": "murattal",
+   "ayah": "97:4",
+   "words": 9,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 64.19583200477064
+  },
+  {
+   "reciter": "Hudhaify_64kbps",
+   "style": "murattal",
+   "ayah": "97:5",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.9444444444444444,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 29.548457940109074
+  },
+  {
+   "reciter": "Hudhaify_64kbps",
+   "style": "murattal",
+   "ayah": "103:1",
+   "words": 1,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.8,
+   "mismatch": false,
+   "found_ok": false,
+   "ms": 15.936833107843995
+  },
+  {
+   "reciter": "Hudhaify_64kbps",
+   "style": "murattal",
+   "ayah": "103:2",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 30.509417061693966
+  },
+  {
+   "reciter": "Hudhaify_64kbps",
+   "style": "murattal",
+   "ayah": "103:3",
+   "words": 9,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.975609756097561,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 62.95641709584743
+  },
+  {
+   "reciter": "Hudhaify_64kbps",
+   "style": "murattal",
+   "ayah": "108:1",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.9333333333333333,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 33.84549997281283
+  },
+  {
+   "reciter": "Hudhaify_64kbps",
+   "style": "murattal",
+   "ayah": "108:2",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 22.701000096276402
+  },
+  {
+   "reciter": "Hudhaify_64kbps",
+   "style": "murattal",
+   "ayah": "108:3",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 28.534290962852538
+  },
+  {
+   "reciter": "Hudhaify_64kbps",
+   "style": "murattal",
+   "ayah": "112:1",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 22.61450095102191
+  },
+  {
+   "reciter": "Hudhaify_64kbps",
+   "style": "murattal",
+   "ayah": "112:2",
+   "words": 2,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.8571428571428572,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 20.05279203876853
+  },
+  {
+   "reciter": "Hudhaify_64kbps",
+   "style": "murattal",
+   "ayah": "112:3",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 22.445499897003174
+  },
+  {
+   "reciter": "Hudhaify_64kbps",
+   "style": "murattal",
+   "ayah": "112:4",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 27.59950002655387
+  },
+  {
+   "reciter": "Hudhaify_64kbps",
+   "style": "murattal",
+   "ayah": "113:1",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 24.347873870283365
+  },
+  {
+   "reciter": "Hudhaify_64kbps",
+   "style": "murattal",
+   "ayah": "113:2",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.8888888888888888,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 23.760458920150995
+  },
+  {
+   "reciter": "Hudhaify_64kbps",
+   "style": "murattal",
+   "ayah": "113:3",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.9375,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 29.256041976623237
+  },
+  {
+   "reciter": "Hudhaify_64kbps",
+   "style": "murattal",
+   "ayah": "113:4",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 33.92533294390887
+  },
+  {
+   "reciter": "Hudhaify_64kbps",
+   "style": "murattal",
+   "ayah": "113:5",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 29.332334059290588
+  },
+  {
+   "reciter": "Hudhaify_64kbps",
+   "style": "murattal",
+   "ayah": "114:1",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 29.779332922771573
+  },
+  {
+   "reciter": "Hudhaify_64kbps",
+   "style": "murattal",
+   "ayah": "114:2",
+   "words": 2,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 23.71020894497633
+  },
+  {
+   "reciter": "Hudhaify_64kbps",
+   "style": "murattal",
+   "ayah": "114:3",
+   "words": 2,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 24.73108295816928
+  },
+  {
+   "reciter": "Hudhaify_64kbps",
+   "style": "murattal",
+   "ayah": "114:4",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 34.376624040305614
+  },
+  {
+   "reciter": "Hudhaify_64kbps",
+   "style": "murattal",
+   "ayah": "114:5",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 35.126166068948805
+  },
+  {
+   "reciter": "Hudhaify_64kbps",
+   "style": "murattal",
+   "ayah": "114:6",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": false,
+   "ms": 33.49125001113862
+  },
+  {
+   "reciter": "Husary_64kbps",
+   "style": "murattal",
+   "ayah": "1:1",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 28.860957943834364
+  },
+  {
+   "reciter": "Husary_64kbps",
+   "style": "murattal",
+   "ayah": "1:2",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 32.59762504603714
+  },
+  {
+   "reciter": "Husary_64kbps",
+   "style": "murattal",
+   "ayah": "1:3",
+   "words": 2,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": false,
+   "ms": 24.683374096639454
+  },
+  {
+   "reciter": "Husary_64kbps",
+   "style": "murattal",
+   "ayah": "1:4",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 25.62474994920194
+  },
+  {
+   "reciter": "Husary_64kbps",
+   "style": "murattal",
+   "ayah": "1:5",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 34.79833295568824
+  },
+  {
+   "reciter": "Husary_64kbps",
+   "style": "murattal",
+   "ayah": "1:6",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 28.71595905162394
+  },
+  {
+   "reciter": "Husary_64kbps",
+   "style": "murattal",
+   "ayah": "1:7",
+   "words": 9,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 84.11245886236429
+  },
+  {
+   "reciter": "Husary_64kbps",
+   "style": "murattal",
+   "ayah": "2:1",
+   "words": 1,
+   "flagged": 1,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 45.14633305370808
+  },
+  {
+   "reciter": "Husary_64kbps",
+   "style": "murattal",
+   "ayah": "2:2",
+   "words": 7,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 67.04316602554172
+  },
+  {
+   "reciter": "Husary_64kbps",
+   "style": "murattal",
+   "ayah": "2:5",
+   "words": 8,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 104.64587504975498
+  },
+  {
+   "reciter": "Husary_64kbps",
+   "style": "murattal",
+   "ayah": "36:1",
+   "words": 1,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 26.616958086378872
+  },
+  {
+   "reciter": "Husary_64kbps",
+   "style": "murattal",
+   "ayah": "67:1",
+   "words": 9,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 81.81383402552456
+  },
+  {
+   "reciter": "Husary_64kbps",
+   "style": "murattal",
+   "ayah": "67:2",
+   "words": 11,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.9795918367346939,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 137.8042500000447
+  },
+  {
+   "reciter": "Husary_64kbps",
+   "style": "murattal",
+   "ayah": "97:1",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 58.536167023703456
+  },
+  {
+   "reciter": "Husary_64kbps",
+   "style": "murattal",
+   "ayah": "97:2",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 45.68399989511818
+  },
+  {
+   "reciter": "Husary_64kbps",
+   "style": "murattal",
+   "ayah": "97:3",
+   "words": 6,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 49.5907929725945
+  },
+  {
+   "reciter": "Husary_64kbps",
+   "style": "murattal",
+   "ayah": "97:4",
+   "words": 9,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 94.73966702353209
+  },
+  {
+   "reciter": "Husary_64kbps",
+   "style": "murattal",
+   "ayah": "97:5",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 38.82470796816051
+  },
+  {
+   "reciter": "Husary_64kbps",
+   "style": "murattal",
+   "ayah": "103:1",
+   "words": 1,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 18.170124967582524
+  },
+  {
+   "reciter": "Husary_64kbps",
+   "style": "murattal",
+   "ayah": "103:2",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 35.34708300139755
+  },
+  {
+   "reciter": "Husary_64kbps",
+   "style": "murattal",
+   "ayah": "103:3",
+   "words": 9,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.975609756097561,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 113.9467500615865
+  },
+  {
+   "reciter": "Husary_64kbps",
+   "style": "murattal",
+   "ayah": "108:1",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 42.64437488745898
+  },
+  {
+   "reciter": "Husary_64kbps",
+   "style": "murattal",
+   "ayah": "108:2",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 29.42516701295972
+  },
+  {
+   "reciter": "Husary_64kbps",
+   "style": "murattal",
+   "ayah": "108:3",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 38.4420829359442
+  },
+  {
+   "reciter": "Husary_64kbps",
+   "style": "murattal",
+   "ayah": "112:1",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 30.793917016126215
+  },
+  {
+   "reciter": "Husary_64kbps",
+   "style": "murattal",
+   "ayah": "112:2",
+   "words": 2,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 26.102333911694586
+  },
+  {
+   "reciter": "Husary_64kbps",
+   "style": "murattal",
+   "ayah": "112:3",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 30.709290993399918
+  },
+  {
+   "reciter": "Husary_64kbps",
+   "style": "murattal",
+   "ayah": "112:4",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 40.24762497283518
+  },
+  {
+   "reciter": "Husary_64kbps",
+   "style": "murattal",
+   "ayah": "113:1",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 32.65116596594453
+  },
+  {
+   "reciter": "Husary_64kbps",
+   "style": "murattal",
+   "ayah": "113:2",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 28.43724994454533
+  },
+  {
+   "reciter": "Husary_64kbps",
+   "style": "murattal",
+   "ayah": "113:3",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 38.88333204668015
+  },
+  {
+   "reciter": "Husary_64kbps",
+   "style": "murattal",
+   "ayah": "113:4",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 46.31220898590982
+  },
+  {
+   "reciter": "Husary_64kbps",
+   "style": "murattal",
+   "ayah": "113:5",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 39.52125005889684
+  },
+  {
+   "reciter": "Husary_64kbps",
+   "style": "murattal",
+   "ayah": "114:1",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 38.28804206568748
+  },
+  {
+   "reciter": "Husary_64kbps",
+   "style": "murattal",
+   "ayah": "114:2",
+   "words": 2,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 24.911707965657115
+  },
+  {
+   "reciter": "Husary_64kbps",
+   "style": "murattal",
+   "ayah": "114:3",
+   "words": 2,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 25.72070702444762
+  },
+  {
+   "reciter": "Husary_64kbps",
+   "style": "murattal",
+   "ayah": "114:4",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 44.96795800514519
+  },
+  {
+   "reciter": "Husary_64kbps",
+   "style": "murattal",
+   "ayah": "114:5",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 51.81433295365423
+  },
+  {
+   "reciter": "Husary_64kbps",
+   "style": "murattal",
+   "ayah": "114:6",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": false,
+   "ms": 40.07554205600172
+  },
+  {
+   "reciter": "Husary_Muallim_128kbps",
+   "style": "muallim",
+   "ayah": "1:1",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 39.03537604492158
+  },
+  {
+   "reciter": "Husary_Muallim_128kbps",
+   "style": "muallim",
+   "ayah": "1:2",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 40.91220803093165
+  },
+  {
+   "reciter": "Husary_Muallim_128kbps",
+   "style": "muallim",
+   "ayah": "1:3",
+   "words": 2,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": false,
+   "ms": 29.928458970971406
+  },
+  {
+   "reciter": "Husary_Muallim_128kbps",
+   "style": "muallim",
+   "ayah": "1:4",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 30.4109170101583
+  },
+  {
+   "reciter": "Husary_Muallim_128kbps",
+   "style": "muallim",
+   "ayah": "1:5",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 44.83341705054045
+  },
+  {
+   "reciter": "Husary_Muallim_128kbps",
+   "style": "muallim",
+   "ayah": "1:6",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 35.83166701719165
+  },
+  {
+   "reciter": "Husary_Muallim_128kbps",
+   "style": "muallim",
+   "ayah": "1:7",
+   "words": 9,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 115.35391700454056
+  },
+  {
+   "reciter": "Husary_Muallim_128kbps",
+   "style": "muallim",
+   "ayah": "2:1",
+   "words": 1,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 55.67000003065914
+  },
+  {
+   "reciter": "Husary_Muallim_128kbps",
+   "style": "muallim",
+   "ayah": "2:2",
+   "words": 7,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.9615384615384616,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 77.02683296520263
+  },
+  {
+   "reciter": "Husary_Muallim_128kbps",
+   "style": "muallim",
+   "ayah": "2:5",
+   "words": 8,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 110.58249999769032
+  },
+  {
+   "reciter": "Husary_Muallim_128kbps",
+   "style": "muallim",
+   "ayah": "36:1",
+   "words": 1,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 33.36445800960064
+  },
+  {
+   "reciter": "Husary_Muallim_128kbps",
+   "style": "muallim",
+   "ayah": "67:1",
+   "words": 9,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 73.74891696963459
+  },
+  {
+   "reciter": "Husary_Muallim_128kbps",
+   "style": "muallim",
+   "ayah": "67:2",
+   "words": 11,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.9795918367346939,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 121.04795908089727
+  },
+  {
+   "reciter": "Husary_Muallim_128kbps",
+   "style": "muallim",
+   "ayah": "97:1",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 60.22600003052503
+  },
+  {
+   "reciter": "Husary_Muallim_128kbps",
+   "style": "muallim",
+   "ayah": "97:2",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 45.41658400557935
+  },
+  {
+   "reciter": "Husary_Muallim_128kbps",
+   "style": "muallim",
+   "ayah": "97:3",
+   "words": 6,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 50.41683407034725
+  },
+  {
+   "reciter": "Husary_Muallim_128kbps",
+   "style": "muallim",
+   "ayah": "97:4",
+   "words": 11,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.8048780487804879,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 127.84949888009578
+  },
+  {
+   "reciter": "Husary_Muallim_128kbps",
+   "style": "muallim",
+   "ayah": "97:5",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 46.38070904184133
+  },
+  {
+   "reciter": "Husary_Muallim_128kbps",
+   "style": "muallim",
+   "ayah": "103:1",
+   "words": 1,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 22.778959129936993
+  },
+  {
+   "reciter": "Husary_Muallim_128kbps",
+   "style": "muallim",
+   "ayah": "103:2",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 49.03541598469019
+  },
+  {
+   "reciter": "Husary_Muallim_128kbps",
+   "style": "muallim",
+   "ayah": "103:3",
+   "words": 10,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.8913043478260869,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 133.73608293477446
+  },
+  {
+   "reciter": "Husary_Muallim_128kbps",
+   "style": "muallim",
+   "ayah": "108:1",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 44.35700108297169
+  },
+  {
+   "reciter": "Husary_Muallim_128kbps",
+   "style": "muallim",
+   "ayah": "108:2",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 33.301041927188635
+  },
+  {
+   "reciter": "Husary_Muallim_128kbps",
+   "style": "muallim",
+   "ayah": "108:3",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 42.81470796559006
+  },
+  {
+   "reciter": "Husary_Muallim_128kbps",
+   "style": "muallim",
+   "ayah": "112:1",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 31.147624016739428
+  },
+  {
+   "reciter": "Husary_Muallim_128kbps",
+   "style": "muallim",
+   "ayah": "112:2",
+   "words": 2,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 29.279625043272972
+  },
+  {
+   "reciter": "Husary_Muallim_128kbps",
+   "style": "muallim",
+   "ayah": "112:3",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 31.132166041061282
+  },
+  {
+   "reciter": "Husary_Muallim_128kbps",
+   "style": "muallim",
+   "ayah": "112:4",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 42.28487494401634
+  },
+  {
+   "reciter": "Husary_Muallim_128kbps",
+   "style": "muallim",
+   "ayah": "113:1",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 32.87216683384031
+  },
+  {
+   "reciter": "Husary_Muallim_128kbps",
+   "style": "muallim",
+   "ayah": "113:2",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 30.3112919209525
+  },
+  {
+   "reciter": "Husary_Muallim_128kbps",
+   "style": "muallim",
+   "ayah": "113:3",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 39.20733404811472
+  },
+  {
+   "reciter": "Husary_Muallim_128kbps",
+   "style": "muallim",
+   "ayah": "113:4",
+   "words": 5,
+   "flagged": 1,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 43.88862487394363
+  },
+  {
+   "reciter": "Husary_Muallim_128kbps",
+   "style": "muallim",
+   "ayah": "113:5",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 43.928499915637076
+  },
+  {
+   "reciter": "Husary_Muallim_128kbps",
+   "style": "muallim",
+   "ayah": "114:1",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 36.77762486040592
+  },
+  {
+   "reciter": "Husary_Muallim_128kbps",
+   "style": "muallim",
+   "ayah": "114:2",
+   "words": 2,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 26.580125093460083
+  },
+  {
+   "reciter": "Husary_Muallim_128kbps",
+   "style": "muallim",
+   "ayah": "114:3",
+   "words": 2,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 26.51429083198309
+  },
+  {
+   "reciter": "Husary_Muallim_128kbps",
+   "style": "muallim",
+   "ayah": "114:4",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 41.506666922941804
+  },
+  {
+   "reciter": "Husary_Muallim_128kbps",
+   "style": "muallim",
+   "ayah": "114:5",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 45.97899899818003
+  },
+  {
+   "reciter": "Husary_Muallim_128kbps",
+   "style": "muallim",
+   "ayah": "114:6",
+   "words": 0,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.47619047619047616,
+   "mismatch": true,
+   "found_ok": false,
+   "ms": 45.26824993081391
+  },
+  {
+   "reciter": "Husary_Mujawwad_64kbps",
+   "style": "mujawwad",
+   "ayah": "1:1",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 50.56133400648832
+  },
+  {
+   "reciter": "Husary_Mujawwad_64kbps",
+   "style": "mujawwad",
+   "ayah": "1:2",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 50.54625007323921
+  },
+  {
+   "reciter": "Husary_Mujawwad_64kbps",
+   "style": "mujawwad",
+   "ayah": "1:3",
+   "words": 2,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": false,
+   "ms": 39.567042025737464
+  },
+  {
+   "reciter": "Husary_Mujawwad_64kbps",
+   "style": "mujawwad",
+   "ayah": "1:4",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 40.62029207125306
+  },
+  {
+   "reciter": "Husary_Mujawwad_64kbps",
+   "style": "mujawwad",
+   "ayah": "1:5",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 59.42024907562882
+  },
+  {
+   "reciter": "Husary_Mujawwad_64kbps",
+   "style": "mujawwad",
+   "ayah": "1:6",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 51.86741694342345
+  },
+  {
+   "reciter": "Husary_Mujawwad_64kbps",
+   "style": "mujawwad",
+   "ayah": "1:7",
+   "words": 9,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 130.05483301822096
+  },
+  {
+   "reciter": "Husary_Mujawwad_64kbps",
+   "style": "mujawwad",
+   "ayah": "2:1",
+   "words": 1,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 67.8534988546744
+  },
+  {
+   "reciter": "Husary_Mujawwad_64kbps",
+   "style": "mujawwad",
+   "ayah": "2:2",
+   "words": 7,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.9615384615384616,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 133.98124987725168
+  },
+  {
+   "reciter": "Husary_Mujawwad_64kbps",
+   "style": "mujawwad",
+   "ayah": "2:5",
+   "words": 8,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 128.14124894794077
+  },
+  {
+   "reciter": "Husary_Mujawwad_64kbps",
+   "style": "mujawwad",
+   "ayah": "36:1",
+   "words": 1,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 36.254707956686616
+  },
+  {
+   "reciter": "Husary_Mujawwad_64kbps",
+   "style": "mujawwad",
+   "ayah": "67:1",
+   "words": 9,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.96875,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 110.53341592196375
+  },
+  {
+   "reciter": "Husary_Mujawwad_64kbps",
+   "style": "mujawwad",
+   "ayah": "97:1",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 75.08387602865696
+  },
+  {
+   "reciter": "Husary_Mujawwad_64kbps",
+   "style": "mujawwad",
+   "ayah": "97:2",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 57.013000012375414
+  },
+  {
+   "reciter": "Husary_Mujawwad_64kbps",
+   "style": "mujawwad",
+   "ayah": "97:3",
+   "words": 6,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 61.0603749519214
+  },
+  {
+   "reciter": "Husary_Mujawwad_64kbps",
+   "style": "mujawwad",
+   "ayah": "97:4",
+   "words": 9,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 119.26691594999284
+  },
+  {
+   "reciter": "Husary_Mujawwad_64kbps",
+   "style": "mujawwad",
+   "ayah": "97:5",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 50.267792074009776
+  },
+  {
+   "reciter": "Husary_Mujawwad_64kbps",
+   "style": "mujawwad",
+   "ayah": "103:1",
+   "words": 1,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 31.118624145165086
+  },
+  {
+   "reciter": "Husary_Mujawwad_64kbps",
+   "style": "mujawwad",
+   "ayah": "103:2",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 47.371249995194376
+  },
+  {
+   "reciter": "Husary_Mujawwad_64kbps",
+   "style": "mujawwad",
+   "ayah": "103:3",
+   "words": 9,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 134.12070798221976
+  },
+  {
+   "reciter": "Husary_Mujawwad_64kbps",
+   "style": "mujawwad",
+   "ayah": "108:1",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 55.78237504232675
+  },
+  {
+   "reciter": "Husary_Mujawwad_64kbps",
+   "style": "mujawwad",
+   "ayah": "108:2",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 43.0956669151783
+  },
+  {
+   "reciter": "Husary_Mujawwad_64kbps",
+   "style": "mujawwad",
+   "ayah": "108:3",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 47.1557080745697
+  },
+  {
+   "reciter": "Husary_Mujawwad_64kbps",
+   "style": "mujawwad",
+   "ayah": "112:1",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 43.55837497860193
+  },
+  {
+   "reciter": "Husary_Mujawwad_64kbps",
+   "style": "mujawwad",
+   "ayah": "112:2",
+   "words": 2,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 33.38729101233184
+  },
+  {
+   "reciter": "Husary_Mujawwad_64kbps",
+   "style": "mujawwad",
+   "ayah": "112:3",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 38.89733296819031
+  },
+  {
+   "reciter": "Husary_Mujawwad_64kbps",
+   "style": "mujawwad",
+   "ayah": "112:4",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 46.45775002427399
+  },
+  {
+   "reciter": "Husary_Mujawwad_64kbps",
+   "style": "mujawwad",
+   "ayah": "113:1",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 44.94645807426423
+  },
+  {
+   "reciter": "Husary_Mujawwad_64kbps",
+   "style": "mujawwad",
+   "ayah": "113:2",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 43.60362491570413
+  },
+  {
+   "reciter": "Husary_Mujawwad_64kbps",
+   "style": "mujawwad",
+   "ayah": "113:3",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.9375,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 52.3151260567829
+  },
+  {
+   "reciter": "Husary_Mujawwad_64kbps",
+   "style": "mujawwad",
+   "ayah": "113:4",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 62.40579194854945
+  },
+  {
+   "reciter": "Husary_Mujawwad_64kbps",
+   "style": "mujawwad",
+   "ayah": "113:5",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 57.58179200347513
+  },
+  {
+   "reciter": "Husary_Mujawwad_64kbps",
+   "style": "mujawwad",
+   "ayah": "114:1",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 63.29345901031047
+  },
+  {
+   "reciter": "Husary_Mujawwad_64kbps",
+   "style": "mujawwad",
+   "ayah": "114:2",
+   "words": 2,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 32.472458900883794
+  },
+  {
+   "reciter": "Husary_Mujawwad_64kbps",
+   "style": "mujawwad",
+   "ayah": "114:3",
+   "words": 2,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 37.81441692262888
+  },
+  {
+   "reciter": "Husary_Mujawwad_64kbps",
+   "style": "mujawwad",
+   "ayah": "114:4",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 62.411581980995834
+  },
+  {
+   "reciter": "Husary_Mujawwad_64kbps",
+   "style": "mujawwad",
+   "ayah": "114:5",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 79.79537500068545
+  },
+  {
+   "reciter": "Husary_Mujawwad_64kbps",
+   "style": "mujawwad",
+   "ayah": "114:6",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": false,
+   "ms": 60.88720797561109
+  },
+  {
+   "reciter": "Khaalid_Abdullaah_al-Qahtaanee_192kbps",
+   "style": "murattal",
+   "ayah": "1:1",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 23.680875077843666
+  },
+  {
+   "reciter": "Khaalid_Abdullaah_al-Qahtaanee_192kbps",
+   "style": "murattal",
+   "ayah": "1:2",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.8888888888888888,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 29.10354093182832
+  },
+  {
+   "reciter": "Khaalid_Abdullaah_al-Qahtaanee_192kbps",
+   "style": "murattal",
+   "ayah": "1:3",
+   "words": 2,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": false,
+   "ms": 23.952206945978105
+  },
+  {
+   "reciter": "Khaalid_Abdullaah_al-Qahtaanee_192kbps",
+   "style": "murattal",
+   "ayah": "1:4",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.9090909090909091,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 22.686625132337213
+  },
+  {
+   "reciter": "Khaalid_Abdullaah_al-Qahtaanee_192kbps",
+   "style": "murattal",
+   "ayah": "1:5",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 30.030749971047044
+  },
+  {
+   "reciter": "Khaalid_Abdullaah_al-Qahtaanee_192kbps",
+   "style": "murattal",
+   "ayah": "1:6",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 25.04545811098069
+  },
+  {
+   "reciter": "Khaalid_Abdullaah_al-Qahtaanee_192kbps",
+   "style": "murattal",
+   "ayah": "1:7",
+   "words": 9,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 74.72483406309038
+  },
+  {
+   "reciter": "Khaalid_Abdullaah_al-Qahtaanee_192kbps",
+   "style": "murattal",
+   "ayah": "2:1",
+   "words": 1,
+   "flagged": 1,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 33.97887502796948
+  },
+  {
+   "reciter": "Khaalid_Abdullaah_al-Qahtaanee_192kbps",
+   "style": "murattal",
+   "ayah": "2:2",
+   "words": 7,
+   "flagged": 1,
+   "flagged_basic": 0,
+   "sim": 0.9615384615384616,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 48.32954204175621
+  },
+  {
+   "reciter": "Khaalid_Abdullaah_al-Qahtaanee_192kbps",
+   "style": "murattal",
+   "ayah": "2:5",
+   "words": 8,
+   "flagged": 1,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 57.242875918745995
+  },
+  {
+   "reciter": "Khaalid_Abdullaah_al-Qahtaanee_192kbps",
+   "style": "murattal",
+   "ayah": "36:1",
+   "words": 1,
+   "flagged": 1,
+   "flagged_basic": 1,
+   "sim": 0.6,
+   "mismatch": false,
+   "found_ok": false,
+   "ms": 32.77145803440362
+  },
+  {
+   "reciter": "Khaalid_Abdullaah_al-Qahtaanee_192kbps",
+   "style": "murattal",
+   "ayah": "67:1",
+   "words": 9,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.96875,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 56.58262502402067
+  },
+  {
+   "reciter": "Khaalid_Abdullaah_al-Qahtaanee_192kbps",
+   "style": "murattal",
+   "ayah": "67:2",
+   "words": 11,
+   "flagged": 1,
+   "flagged_basic": 0,
+   "sim": 0.96,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 88.08554196730256
+  },
+  {
+   "reciter": "Khaalid_Abdullaah_al-Qahtaanee_192kbps",
+   "style": "murattal",
+   "ayah": "97:1",
+   "words": 5,
+   "flagged": 1,
+   "flagged_basic": 1,
+   "sim": 0.9047619047619048,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 39.05749996192753
+  },
+  {
+   "reciter": "Khaalid_Abdullaah_al-Qahtaanee_192kbps",
+   "style": "murattal",
+   "ayah": "97:2",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 30.627293046563864
+  },
+  {
+   "reciter": "Khaalid_Abdullaah_al-Qahtaanee_192kbps",
+   "style": "murattal",
+   "ayah": "97:3",
+   "words": 6,
+   "flagged": 1,
+   "flagged_basic": 1,
+   "sim": 0.9473684210526316,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 29.54683394636959
+  },
+  {
+   "reciter": "Khaalid_Abdullaah_al-Qahtaanee_192kbps",
+   "style": "murattal",
+   "ayah": "97:4",
+   "words": 9,
+   "flagged": 1,
+   "flagged_basic": 0,
+   "sim": 0.9696969696969697,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 55.95883296336979
+  },
+  {
+   "reciter": "Khaalid_Abdullaah_al-Qahtaanee_192kbps",
+   "style": "murattal",
+   "ayah": "97:5",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 26.623748941347003
+  },
+  {
+   "reciter": "Khaalid_Abdullaah_al-Qahtaanee_192kbps",
+   "style": "murattal",
+   "ayah": "103:1",
+   "words": 1,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.8,
+   "mismatch": false,
+   "found_ok": false,
+   "ms": 15.296750119887292
+  },
+  {
+   "reciter": "Khaalid_Abdullaah_al-Qahtaanee_192kbps",
+   "style": "murattal",
+   "ayah": "103:2",
+   "words": 4,
+   "flagged": 1,
+   "flagged_basic": 1,
+   "sim": 0.9285714285714286,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 24.3879989720881
+  },
+  {
+   "reciter": "Khaalid_Abdullaah_al-Qahtaanee_192kbps",
+   "style": "murattal",
+   "ayah": "103:3",
+   "words": 9,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.975609756097561,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 58.90833295416087
+  },
+  {
+   "reciter": "Khaalid_Abdullaah_al-Qahtaanee_192kbps",
+   "style": "murattal",
+   "ayah": "108:1",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.9333333333333333,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 29.520042124204338
+  },
+  {
+   "reciter": "Khaalid_Abdullaah_al-Qahtaanee_192kbps",
+   "style": "murattal",
+   "ayah": "108:2",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 20.319000002928078
+  },
+  {
+   "reciter": "Khaalid_Abdullaah_al-Qahtaanee_192kbps",
+   "style": "murattal",
+   "ayah": "108:3",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 23.945834022015333
+  },
+  {
+   "reciter": "Khaalid_Abdullaah_al-Qahtaanee_192kbps",
+   "style": "murattal",
+   "ayah": "112:1",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 20.6374159315601
+  },
+  {
+   "reciter": "Khaalid_Abdullaah_al-Qahtaanee_192kbps",
+   "style": "murattal",
+   "ayah": "112:2",
+   "words": 2,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 17.51991710625589
+  },
+  {
+   "reciter": "Khaalid_Abdullaah_al-Qahtaanee_192kbps",
+   "style": "murattal",
+   "ayah": "112:3",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 20.521458936855197
+  },
+  {
+   "reciter": "Khaalid_Abdullaah_al-Qahtaanee_192kbps",
+   "style": "murattal",
+   "ayah": "112:4",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 24.888165993615985
+  },
+  {
+   "reciter": "Khaalid_Abdullaah_al-Qahtaanee_192kbps",
+   "style": "murattal",
+   "ayah": "113:1",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.9230769230769231,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 22.830584086477757
+  },
+  {
+   "reciter": "Khaalid_Abdullaah_al-Qahtaanee_192kbps",
+   "style": "murattal",
+   "ayah": "113:2",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 19.827250041998923
+  },
+  {
+   "reciter": "Khaalid_Abdullaah_al-Qahtaanee_192kbps",
+   "style": "murattal",
+   "ayah": "113:3",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 26.776625076308846
+  },
+  {
+   "reciter": "Khaalid_Abdullaah_al-Qahtaanee_192kbps",
+   "style": "murattal",
+   "ayah": "113:4",
+   "words": 5,
+   "flagged": 1,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 29.44125107023865
+  },
+  {
+   "reciter": "Khaalid_Abdullaah_al-Qahtaanee_192kbps",
+   "style": "murattal",
+   "ayah": "113:5",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 26.038916897960007
+  },
+  {
+   "reciter": "Khaalid_Abdullaah_al-Qahtaanee_192kbps",
+   "style": "murattal",
+   "ayah": "114:1",
+   "words": 4,
+   "flagged": 1,
+   "flagged_basic": 0,
+   "sim": 0.9166666666666666,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 27.677415986545384
+  },
+  {
+   "reciter": "Khaalid_Abdullaah_al-Qahtaanee_192kbps",
+   "style": "murattal",
+   "ayah": "114:2",
+   "words": 2,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 19.679791992530227
+  },
+  {
+   "reciter": "Khaalid_Abdullaah_al-Qahtaanee_192kbps",
+   "style": "murattal",
+   "ayah": "114:3",
+   "words": 2,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 21.51008404325694
+  },
+  {
+   "reciter": "Khaalid_Abdullaah_al-Qahtaanee_192kbps",
+   "style": "murattal",
+   "ayah": "114:4",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.9333333333333333,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 28.304957901127636
+  },
+  {
+   "reciter": "Khaalid_Abdullaah_al-Qahtaanee_192kbps",
+   "style": "murattal",
+   "ayah": "114:5",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 31.36916598305106
+  },
+  {
+   "reciter": "Khaalid_Abdullaah_al-Qahtaanee_192kbps",
+   "style": "murattal",
+   "ayah": "114:6",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": false,
+   "ms": 28.76400004606694
+  },
+  {
+   "reciter": "Maher_AlMuaiqly_64kbps",
+   "style": "murattal",
+   "ayah": "1:1",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 24.019207921810448
+  },
+  {
+   "reciter": "Maher_AlMuaiqly_64kbps",
+   "style": "murattal",
+   "ayah": "1:2",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.8333333333333334,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 23.447624989785254
+  },
+  {
+   "reciter": "Maher_AlMuaiqly_64kbps",
+   "style": "murattal",
+   "ayah": "1:3",
+   "words": 2,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": false,
+   "ms": 19.92566604167223
+  },
+  {
+   "reciter": "Maher_AlMuaiqly_64kbps",
+   "style": "murattal",
+   "ayah": "1:4",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 20.238958997651935
+  },
+  {
+   "reciter": "Maher_AlMuaiqly_64kbps",
+   "style": "murattal",
+   "ayah": "1:5",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 25.042082997970283
+  },
+  {
+   "reciter": "Maher_AlMuaiqly_64kbps",
+   "style": "murattal",
+   "ayah": "1:6",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 19.265374983660877
+  },
+  {
+   "reciter": "Maher_AlMuaiqly_64kbps",
+   "style": "murattal",
+   "ayah": "1:7",
+   "words": 9,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.975,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 61.28733302466571
+  },
+  {
+   "reciter": "Maher_AlMuaiqly_64kbps",
+   "style": "murattal",
+   "ayah": "2:1",
+   "words": 1,
+   "flagged": 1,
+   "flagged_basic": 0,
+   "sim": 0.875,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 25.993957999162376
+  },
+  {
+   "reciter": "Maher_AlMuaiqly_64kbps",
+   "style": "murattal",
+   "ayah": "2:2",
+   "words": 7,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.9615384615384616,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 37.92541706934571
+  },
+  {
+   "reciter": "Maher_AlMuaiqly_64kbps",
+   "style": "murattal",
+   "ayah": "2:5",
+   "words": 8,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.9032258064516129,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 50.57529092300683
+  },
+  {
+   "reciter": "Maher_AlMuaiqly_64kbps",
+   "style": "murattal",
+   "ayah": "36:1",
+   "words": 1,
+   "flagged": 1,
+   "flagged_basic": 1,
+   "sim": 0.6,
+   "mismatch": false,
+   "found_ok": false,
+   "ms": 21.612207870930433
+  },
+  {
+   "reciter": "Maher_AlMuaiqly_64kbps",
+   "style": "murattal",
+   "ayah": "67:1",
+   "words": 9,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.96875,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 42.269541998393834
+  },
+  {
+   "reciter": "Maher_AlMuaiqly_64kbps",
+   "style": "murattal",
+   "ayah": "67:2",
+   "words": 11,
+   "flagged": 1,
+   "flagged_basic": 0,
+   "sim": 0.9795918367346939,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 67.28866707999259
+  },
+  {
+   "reciter": "Maher_AlMuaiqly_64kbps",
+   "style": "murattal",
+   "ayah": "97:1",
+   "words": 5,
+   "flagged": 1,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 29.70287506468594
+  },
+  {
+   "reciter": "Maher_AlMuaiqly_64kbps",
+   "style": "murattal",
+   "ayah": "97:2",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 25.679040933027864
+  },
+  {
+   "reciter": "Maher_AlMuaiqly_64kbps",
+   "style": "murattal",
+   "ayah": "97:3",
+   "words": 6,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 25.44199989642948
+  },
+  {
+   "reciter": "Maher_AlMuaiqly_64kbps",
+   "style": "murattal",
+   "ayah": "97:4",
+   "words": 9,
+   "flagged": 1,
+   "flagged_basic": 0,
+   "sim": 0.9696969696969697,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 50.56520807556808
+  },
+  {
+   "reciter": "Maher_AlMuaiqly_64kbps",
+   "style": "murattal",
+   "ayah": "97:5",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 25.5053750006482
+  },
+  {
+   "reciter": "Maher_AlMuaiqly_64kbps",
+   "style": "murattal",
+   "ayah": "103:1",
+   "words": 1,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 12.236458947882056
+  },
+  {
+   "reciter": "Maher_AlMuaiqly_64kbps",
+   "style": "murattal",
+   "ayah": "103:2",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 23.101708968169987
+  },
+  {
+   "reciter": "Maher_AlMuaiqly_64kbps",
+   "style": "murattal",
+   "ayah": "103:3",
+   "words": 13,
+   "flagged": 1,
+   "flagged_basic": 1,
+   "sim": 0.6029411764705883,
+   "mismatch": false,
+   "found_ok": false,
+   "ms": 86.5346658974886
+  },
+  {
+   "reciter": "Maher_AlMuaiqly_64kbps",
+   "style": "murattal",
+   "ayah": "108:1",
+   "words": 3,
+   "flagged": 1,
+   "flagged_basic": 0,
+   "sim": 0.9375,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 25.54774994496256
+  },
+  {
+   "reciter": "Maher_AlMuaiqly_64kbps",
+   "style": "murattal",
+   "ayah": "108:2",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 17.830624943599105
+  },
+  {
+   "reciter": "Maher_AlMuaiqly_64kbps",
+   "style": "murattal",
+   "ayah": "108:3",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.9285714285714286,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 23.363833082839847
+  },
+  {
+   "reciter": "Maher_AlMuaiqly_64kbps",
+   "style": "murattal",
+   "ayah": "112:1",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 17.950290930457413
+  },
+  {
+   "reciter": "Maher_AlMuaiqly_64kbps",
+   "style": "murattal",
+   "ayah": "112:2",
+   "words": 2,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 15.348875080235302
+  },
+  {
+   "reciter": "Maher_AlMuaiqly_64kbps",
+   "style": "murattal",
+   "ayah": "112:3",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 17.872625030577183
+  },
+  {
+   "reciter": "Maher_AlMuaiqly_64kbps",
+   "style": "murattal",
+   "ayah": "112:4",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 22.325374884530902
+  },
+  {
+   "reciter": "Maher_AlMuaiqly_64kbps",
+   "style": "murattal",
+   "ayah": "113:1",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 19.796541891992092
+  },
+  {
+   "reciter": "Maher_AlMuaiqly_64kbps",
+   "style": "murattal",
+   "ayah": "113:2",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 19.061458064243197
+  },
+  {
+   "reciter": "Maher_AlMuaiqly_64kbps",
+   "style": "murattal",
+   "ayah": "113:3",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 23.348832968622446
+  },
+  {
+   "reciter": "Maher_AlMuaiqly_64kbps",
+   "style": "murattal",
+   "ayah": "113:4",
+   "words": 5,
+   "flagged": 1,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 26.13716700579971
+  },
+  {
+   "reciter": "Maher_AlMuaiqly_64kbps",
+   "style": "murattal",
+   "ayah": "113:5",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 24.48258292861283
+  },
+  {
+   "reciter": "Maher_AlMuaiqly_64kbps",
+   "style": "murattal",
+   "ayah": "114:1",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.9166666666666666,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 23.541457951068878
+  },
+  {
+   "reciter": "Maher_AlMuaiqly_64kbps",
+   "style": "murattal",
+   "ayah": "114:2",
+   "words": 2,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 18.240791861899197
+  },
+  {
+   "reciter": "Maher_AlMuaiqly_64kbps",
+   "style": "murattal",
+   "ayah": "114:3",
+   "words": 2,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.8571428571428572,
+   "mismatch": false,
+   "found_ok": false,
+   "ms": 17.666249885223806
+  },
+  {
+   "reciter": "Maher_AlMuaiqly_64kbps",
+   "style": "murattal",
+   "ayah": "114:4",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 26.315541937947273
+  },
+  {
+   "reciter": "Maher_AlMuaiqly_64kbps",
+   "style": "murattal",
+   "ayah": "114:5",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 26.605750084854662
+  },
+  {
+   "reciter": "Maher_AlMuaiqly_64kbps",
+   "style": "murattal",
+   "ayah": "114:6",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": false,
+   "ms": 23.816708009690046
+  },
+  {
+   "reciter": "Minshawy_Mujawwad_64kbps",
+   "style": "mujawwad",
+   "ayah": "1:1",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 64.05458296649158
+  },
+  {
+   "reciter": "Minshawy_Mujawwad_64kbps",
+   "style": "mujawwad",
+   "ayah": "1:2",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 63.562957919202745
+  },
+  {
+   "reciter": "Minshawy_Mujawwad_64kbps",
+   "style": "mujawwad",
+   "ayah": "1:3",
+   "words": 6,
+   "flagged": 1,
+   "flagged_basic": 1,
+   "sim": 0.2962962962962963,
+   "mismatch": true,
+   "found_ok": true,
+   "ms": 111.52566701639444
+  },
+  {
+   "reciter": "Minshawy_Mujawwad_64kbps",
+   "style": "mujawwad",
+   "ayah": "1:4",
+   "words": 10,
+   "flagged": 1,
+   "flagged_basic": 1,
+   "sim": 0.26315789473684215,
+   "mismatch": true,
+   "found_ok": true,
+   "ms": 168.74670912511647
+  },
+  {
+   "reciter": "Minshawy_Mujawwad_64kbps",
+   "style": "mujawwad",
+   "ayah": "1:5",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 72.6039579603821
+  },
+  {
+   "reciter": "Minshawy_Mujawwad_64kbps",
+   "style": "mujawwad",
+   "ayah": "1:6",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 51.543458946980536
+  },
+  {
+   "reciter": "Minshawy_Mujawwad_64kbps",
+   "style": "mujawwad",
+   "ayah": "2:1",
+   "words": 1,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.875,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 41.603040997870266
+  },
+  {
+   "reciter": "Minshawy_Mujawwad_64kbps",
+   "style": "mujawwad",
+   "ayah": "2:2",
+   "words": 7,
+   "flagged": 1,
+   "flagged_basic": 1,
+   "sim": 0.7586206896551724,
+   "mismatch": false,
+   "found_ok": false,
+   "ms": 125.29025005642325
+  },
+  {
+   "reciter": "Minshawy_Mujawwad_64kbps",
+   "style": "mujawwad",
+   "ayah": "2:5",
+   "words": 8,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.9666666666666667,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 156.37820702977479
+  },
+  {
+   "reciter": "Minshawy_Mujawwad_64kbps",
+   "style": "mujawwad",
+   "ayah": "36:1",
+   "words": 1,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.8,
+   "mismatch": false,
+   "found_ok": false,
+   "ms": 29.154874966479838
+  },
+  {
+   "reciter": "Minshawy_Mujawwad_64kbps",
+   "style": "mujawwad",
+   "ayah": "67:1",
+   "words": 9,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.875,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 102.75245807133615
+  },
+  {
+   "reciter": "Minshawy_Mujawwad_64kbps",
+   "style": "mujawwad",
+   "ayah": "67:2",
+   "words": 11,
+   "flagged": 1,
+   "flagged_basic": 0,
+   "sim": 0.9,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 177.1522080525756
+  },
+  {
+   "reciter": "Minshawy_Mujawwad_64kbps",
+   "style": "mujawwad",
+   "ayah": "97:1",
+   "words": 5,
+   "flagged": 2,
+   "flagged_basic": 2,
+   "sim": 0.9,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 66.73316599335521
+  },
+  {
+   "reciter": "Minshawy_Mujawwad_64kbps",
+   "style": "mujawwad",
+   "ayah": "97:2",
+   "words": 5,
+   "flagged": 2,
+   "flagged_basic": 2,
+   "sim": 0.8333333333333334,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 53.54566592723131
+  },
+  {
+   "reciter": "Minshawy_Mujawwad_64kbps",
+   "style": "mujawwad",
+   "ayah": "97:3",
+   "words": 6,
+   "flagged": 1,
+   "flagged_basic": 1,
+   "sim": 0.9473684210526316,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 55.47699995804578
+  },
+  {
+   "reciter": "Minshawy_Mujawwad_64kbps",
+   "style": "mujawwad",
+   "ayah": "97:4",
+   "words": 9,
+   "flagged": 1,
+   "flagged_basic": 1,
+   "sim": 0.8529411764705882,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 112.9824590170756
+  },
+  {
+   "reciter": "Minshawy_Mujawwad_64kbps",
+   "style": "mujawwad",
+   "ayah": "97:5",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.8333333333333334,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 48.69095794856548
+  },
+  {
+   "reciter": "Minshawy_Mujawwad_64kbps",
+   "style": "mujawwad",
+   "ayah": "103:1",
+   "words": 1,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.625,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 35.309959086589515
+  },
+  {
+   "reciter": "Minshawy_Mujawwad_64kbps",
+   "style": "mujawwad",
+   "ayah": "103:2",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.8666666666666667,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 45.76229304075241
+  },
+  {
+   "reciter": "Minshawy_Mujawwad_64kbps",
+   "style": "mujawwad",
+   "ayah": "108:1",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.8666666666666667,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 64.63658402208239
+  },
+  {
+   "reciter": "Minshawy_Mujawwad_64kbps",
+   "style": "mujawwad",
+   "ayah": "108:2",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 35.28174990788102
+  },
+  {
+   "reciter": "Minshawy_Mujawwad_64kbps",
+   "style": "mujawwad",
+   "ayah": "108:3",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 46.768416999839246
+  },
+  {
+   "reciter": "Minshawy_Mujawwad_64kbps",
+   "style": "mujawwad",
+   "ayah": "112:1",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 30.27433401439339
+  },
+  {
+   "reciter": "Minshawy_Mujawwad_64kbps",
+   "style": "mujawwad",
+   "ayah": "112:2",
+   "words": 2,
+   "flagged": 1,
+   "flagged_basic": 0,
+   "sim": 0.625,
+   "mismatch": false,
+   "found_ok": false,
+   "ms": 23.691582959145308
+  },
+  {
+   "reciter": "Minshawy_Mujawwad_64kbps",
+   "style": "mujawwad",
+   "ayah": "112:3",
+   "words": 0,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.46153846153846156,
+   "mismatch": true,
+   "found_ok": false,
+   "ms": 49.528334056958556
+  },
+  {
+   "reciter": "Minshawy_Mujawwad_64kbps",
+   "style": "mujawwad",
+   "ayah": "112:4",
+   "words": 5,
+   "flagged": 1,
+   "flagged_basic": 0,
+   "sim": 0.8666666666666667,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 36.89862508326769
+  },
+  {
+   "reciter": "Minshawy_Mujawwad_64kbps",
+   "style": "mujawwad",
+   "ayah": "113:1",
+   "words": 4,
+   "flagged": 1,
+   "flagged_basic": 1,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 28.84787507355213
+  },
+  {
+   "reciter": "Minshawy_Mujawwad_64kbps",
+   "style": "mujawwad",
+   "ayah": "113:2",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 24.30474990978837
+  },
+  {
+   "reciter": "Minshawy_Mujawwad_64kbps",
+   "style": "mujawwad",
+   "ayah": "113:3",
+   "words": 5,
+   "flagged": 1,
+   "flagged_basic": 1,
+   "sim": 0.8235294117647058,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 46.47195804864168
+  },
+  {
+   "reciter": "Minshawy_Mujawwad_64kbps",
+   "style": "mujawwad",
+   "ayah": "113:4",
+   "words": 5,
+   "flagged": 1,
+   "flagged_basic": 1,
+   "sim": 0.9375,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 51.679291878826916
+  },
+  {
+   "reciter": "Minshawy_Mujawwad_64kbps",
+   "style": "mujawwad",
+   "ayah": "113:5",
+   "words": 5,
+   "flagged": 1,
+   "flagged_basic": 0,
+   "sim": 0.875,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 41.964084026403725
+  },
+  {
+   "reciter": "Minshawy_Mujawwad_64kbps",
+   "style": "mujawwad",
+   "ayah": "114:1",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 30.643792008049786
+  },
+  {
+   "reciter": "Minshawy_Mujawwad_64kbps",
+   "style": "mujawwad",
+   "ayah": "114:2",
+   "words": 2,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 20.395959028974175
+  },
+  {
+   "reciter": "Minshawy_Mujawwad_64kbps",
+   "style": "mujawwad",
+   "ayah": "114:3",
+   "words": 2,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 32.975833979435265
+  },
+  {
+   "reciter": "Minshawy_Mujawwad_64kbps",
+   "style": "mujawwad",
+   "ayah": "114:4",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.9333333333333333,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 44.427832937799394
+  },
+  {
+   "reciter": "Minshawy_Mujawwad_64kbps",
+   "style": "mujawwad",
+   "ayah": "114:5",
+   "words": 5,
+   "flagged": 1,
+   "flagged_basic": 1,
+   "sim": 0.9444444444444444,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 41.674790903925896
+  },
+  {
+   "reciter": "Minshawy_Mujawwad_64kbps",
+   "style": "mujawwad",
+   "ayah": "114:6",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": false,
+   "ms": 37.63004194479436
+  },
+  {
+   "reciter": "Minshawy_Murattal_128kbps",
+   "style": "murattal",
+   "ayah": "1:1",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 28.66208308842033
+  },
+  {
+   "reciter": "Minshawy_Murattal_128kbps",
+   "style": "murattal",
+   "ayah": "1:2",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 30.623542028479278
+  },
+  {
+   "reciter": "Minshawy_Murattal_128kbps",
+   "style": "murattal",
+   "ayah": "1:3",
+   "words": 2,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": false,
+   "ms": 24.317334056831896
+  },
+  {
+   "reciter": "Minshawy_Murattal_128kbps",
+   "style": "murattal",
+   "ayah": "1:4",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 24.28454183973372
+  },
+  {
+   "reciter": "Minshawy_Murattal_128kbps",
+   "style": "murattal",
+   "ayah": "1:5",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 32.9510000301525
+  },
+  {
+   "reciter": "Minshawy_Murattal_128kbps",
+   "style": "murattal",
+   "ayah": "1:6",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 27.906875009648502
+  },
+  {
+   "reciter": "Minshawy_Murattal_128kbps",
+   "style": "murattal",
+   "ayah": "1:7",
+   "words": 9,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.975,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 78.5871249390766
+  },
+  {
+   "reciter": "Minshawy_Murattal_128kbps",
+   "style": "murattal",
+   "ayah": "2:1",
+   "words": 1,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 31.399999978020787
+  },
+  {
+   "reciter": "Minshawy_Murattal_128kbps",
+   "style": "murattal",
+   "ayah": "2:2",
+   "words": 7,
+   "flagged": 1,
+   "flagged_basic": 1,
+   "sim": 0.9230769230769231,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 52.69962502643466
+  },
+  {
+   "reciter": "Minshawy_Murattal_128kbps",
+   "style": "murattal",
+   "ayah": "2:5",
+   "words": 8,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 69.99300105962902
+  },
+  {
+   "reciter": "Minshawy_Murattal_128kbps",
+   "style": "murattal",
+   "ayah": "36:1",
+   "words": 1,
+   "flagged": 1,
+   "flagged_basic": 1,
+   "sim": 0.8,
+   "mismatch": false,
+   "found_ok": false,
+   "ms": 21.840666886419058
+  },
+  {
+   "reciter": "Minshawy_Murattal_128kbps",
+   "style": "murattal",
+   "ayah": "67:1",
+   "words": 9,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.96875,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 59.13104093633592
+  },
+  {
+   "reciter": "Minshawy_Murattal_128kbps",
+   "style": "murattal",
+   "ayah": "67:2",
+   "words": 11,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.9795918367346939,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 88.76266691368073
+  },
+  {
+   "reciter": "Minshawy_Murattal_128kbps",
+   "style": "murattal",
+   "ayah": "97:1",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 47.683084034360945
+  },
+  {
+   "reciter": "Minshawy_Murattal_128kbps",
+   "style": "murattal",
+   "ayah": "97:2",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 37.118125008419156
+  },
+  {
+   "reciter": "Minshawy_Murattal_128kbps",
+   "style": "murattal",
+   "ayah": "97:3",
+   "words": 6,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 37.54675108939409
+  },
+  {
+   "reciter": "Minshawy_Murattal_128kbps",
+   "style": "murattal",
+   "ayah": "97:4",
+   "words": 9,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 76.24099892564118
+  },
+  {
+   "reciter": "Minshawy_Murattal_128kbps",
+   "style": "murattal",
+   "ayah": "97:5",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 33.97704102098942
+  },
+  {
+   "reciter": "Minshawy_Murattal_128kbps",
+   "style": "murattal",
+   "ayah": "103:1",
+   "words": 1,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 15.817251056432724
+  },
+  {
+   "reciter": "Minshawy_Murattal_128kbps",
+   "style": "murattal",
+   "ayah": "103:2",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.9285714285714286,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 31.599707901477814
+  },
+  {
+   "reciter": "Minshawy_Murattal_128kbps",
+   "style": "murattal",
+   "ayah": "103:3",
+   "words": 9,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 82.65058288816363
+  },
+  {
+   "reciter": "Minshawy_Murattal_128kbps",
+   "style": "murattal",
+   "ayah": "108:1",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 33.92308298498392
+  },
+  {
+   "reciter": "Minshawy_Murattal_128kbps",
+   "style": "murattal",
+   "ayah": "108:2",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 23.92287494149059
+  },
+  {
+   "reciter": "Minshawy_Murattal_128kbps",
+   "style": "murattal",
+   "ayah": "108:3",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 27.194333146326244
+  },
+  {
+   "reciter": "Minshawy_Murattal_128kbps",
+   "style": "murattal",
+   "ayah": "112:1",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 21.444833022542298
+  },
+  {
+   "reciter": "Minshawy_Murattal_128kbps",
+   "style": "murattal",
+   "ayah": "112:2",
+   "words": 2,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 18.49995891097933
+  },
+  {
+   "reciter": "Minshawy_Murattal_128kbps",
+   "style": "murattal",
+   "ayah": "112:3",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 21.83970797341317
+  },
+  {
+   "reciter": "Minshawy_Murattal_128kbps",
+   "style": "murattal",
+   "ayah": "112:4",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 28.113957960158587
+  },
+  {
+   "reciter": "Minshawy_Murattal_128kbps",
+   "style": "murattal",
+   "ayah": "113:1",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 24.85020796302706
+  },
+  {
+   "reciter": "Minshawy_Murattal_128kbps",
+   "style": "murattal",
+   "ayah": "113:2",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 22.394125000573695
+  },
+  {
+   "reciter": "Minshawy_Murattal_128kbps",
+   "style": "murattal",
+   "ayah": "113:3",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 29.899207991547883
+  },
+  {
+   "reciter": "Minshawy_Murattal_128kbps",
+   "style": "murattal",
+   "ayah": "113:4",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 35.814209026284516
+  },
+  {
+   "reciter": "Minshawy_Murattal_128kbps",
+   "style": "murattal",
+   "ayah": "113:5",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 29.680916108191013
+  },
+  {
+   "reciter": "Minshawy_Murattal_128kbps",
+   "style": "murattal",
+   "ayah": "114:1",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 26.82691707741469
+  },
+  {
+   "reciter": "Minshawy_Murattal_128kbps",
+   "style": "murattal",
+   "ayah": "114:2",
+   "words": 2,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 19.287543022073805
+  },
+  {
+   "reciter": "Minshawy_Murattal_128kbps",
+   "style": "murattal",
+   "ayah": "114:3",
+   "words": 2,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 19.364582956768572
+  },
+  {
+   "reciter": "Minshawy_Murattal_128kbps",
+   "style": "murattal",
+   "ayah": "114:4",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 30.871041934005916
+  },
+  {
+   "reciter": "Minshawy_Murattal_128kbps",
+   "style": "murattal",
+   "ayah": "114:5",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 34.73762609064579
+  },
+  {
+   "reciter": "Minshawy_Murattal_128kbps",
+   "style": "murattal",
+   "ayah": "114:6",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": false,
+   "ms": 27.49554195906967
+  },
+  {
+   "reciter": "Mohammad_al_Tablaway_64kbps",
+   "style": "murattal",
+   "ayah": "1:1",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 32.29374997317791
+  },
+  {
+   "reciter": "Mohammad_al_Tablaway_64kbps",
+   "style": "murattal",
+   "ayah": "1:2",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 32.724958029575646
+  },
+  {
+   "reciter": "Mohammad_al_Tablaway_64kbps",
+   "style": "murattal",
+   "ayah": "1:3",
+   "words": 2,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": false,
+   "ms": 23.671792005188763
+  },
+  {
+   "reciter": "Mohammad_al_Tablaway_64kbps",
+   "style": "murattal",
+   "ayah": "1:4",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 25.690541951917112
+  },
+  {
+   "reciter": "Mohammad_al_Tablaway_64kbps",
+   "style": "murattal",
+   "ayah": "1:5",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 33.10262504965067
+  },
+  {
+   "reciter": "Mohammad_al_Tablaway_64kbps",
+   "style": "murattal",
+   "ayah": "1:6",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 27.9606661060825
+  },
+  {
+   "reciter": "Mohammad_al_Tablaway_64kbps",
+   "style": "murattal",
+   "ayah": "1:7",
+   "words": 9,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 80.9069168753922
+  },
+  {
+   "reciter": "Mohammad_al_Tablaway_64kbps",
+   "style": "murattal",
+   "ayah": "2:1",
+   "words": 1,
+   "flagged": 1,
+   "flagged_basic": 0,
+   "sim": 0.8888888888888888,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 43.81541698239744
+  },
+  {
+   "reciter": "Mohammad_al_Tablaway_64kbps",
+   "style": "murattal",
+   "ayah": "2:2",
+   "words": 7,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.9615384615384616,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 60.19883300177753
+  },
+  {
+   "reciter": "Mohammad_al_Tablaway_64kbps",
+   "style": "murattal",
+   "ayah": "2:5",
+   "words": 8,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 72.32100004330277
+  },
+  {
+   "reciter": "Mohammad_al_Tablaway_64kbps",
+   "style": "murattal",
+   "ayah": "36:1",
+   "words": 1,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 22.746875998564065
+  },
+  {
+   "reciter": "Mohammad_al_Tablaway_64kbps",
+   "style": "murattal",
+   "ayah": "67:1",
+   "words": 9,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 54.90387510508299
+  },
+  {
+   "reciter": "Mohammad_al_Tablaway_64kbps",
+   "style": "murattal",
+   "ayah": "67:2",
+   "words": 11,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.9795918367346939,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 85.3218330303207
+  },
+  {
+   "reciter": "Mohammad_al_Tablaway_64kbps",
+   "style": "murattal",
+   "ayah": "97:1",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.95,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 57.54087492823601
+  },
+  {
+   "reciter": "Mohammad_al_Tablaway_64kbps",
+   "style": "murattal",
+   "ayah": "97:2",
+   "words": 5,
+   "flagged": 1,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 43.24016603641212
+  },
+  {
+   "reciter": "Mohammad_al_Tablaway_64kbps",
+   "style": "murattal",
+   "ayah": "97:3",
+   "words": 6,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 43.57533296570182
+  },
+  {
+   "reciter": "Mohammad_al_Tablaway_64kbps",
+   "style": "murattal",
+   "ayah": "97:4",
+   "words": 9,
+   "flagged": 1,
+   "flagged_basic": 1,
+   "sim": 0.9696969696969697,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 85.92325099743903
+  },
+  {
+   "reciter": "Mohammad_al_Tablaway_64kbps",
+   "style": "murattal",
+   "ayah": "97:5",
+   "words": 5,
+   "flagged": 2,
+   "flagged_basic": 1,
+   "sim": 0.9444444444444444,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 40.732417022809386
+  },
+  {
+   "reciter": "Mohammad_al_Tablaway_64kbps",
+   "style": "murattal",
+   "ayah": "103:1",
+   "words": 1,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 18.78491707611829
+  },
+  {
+   "reciter": "Mohammad_al_Tablaway_64kbps",
+   "style": "murattal",
+   "ayah": "103:2",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.9285714285714286,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 37.14933292940259
+  },
+  {
+   "reciter": "Mohammad_al_Tablaway_64kbps",
+   "style": "murattal",
+   "ayah": "103:3",
+   "words": 9,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.9761904761904762,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 99.68820901121944
+  },
+  {
+   "reciter": "Mohammad_al_Tablaway_64kbps",
+   "style": "murattal",
+   "ayah": "108:1",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 42.24845801945776
+  },
+  {
+   "reciter": "Mohammad_al_Tablaway_64kbps",
+   "style": "murattal",
+   "ayah": "108:2",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 28.735623927786946
+  },
+  {
+   "reciter": "Mohammad_al_Tablaway_64kbps",
+   "style": "murattal",
+   "ayah": "108:3",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 34.23479199409485
+  },
+  {
+   "reciter": "Mohammad_al_Tablaway_64kbps",
+   "style": "murattal",
+   "ayah": "112:1",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 26.59945806954056
+  },
+  {
+   "reciter": "Mohammad_al_Tablaway_64kbps",
+   "style": "murattal",
+   "ayah": "112:2",
+   "words": 2,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 23.540374008007348
+  },
+  {
+   "reciter": "Mohammad_al_Tablaway_64kbps",
+   "style": "murattal",
+   "ayah": "112:3",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.9230769230769231,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 27.676250087097287
+  },
+  {
+   "reciter": "Mohammad_al_Tablaway_64kbps",
+   "style": "murattal",
+   "ayah": "112:4",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 34.519042004831135
+  },
+  {
+   "reciter": "Mohammad_al_Tablaway_64kbps",
+   "style": "murattal",
+   "ayah": "113:1",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.9285714285714286,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 29.11608398426324
+  },
+  {
+   "reciter": "Mohammad_al_Tablaway_64kbps",
+   "style": "murattal",
+   "ayah": "113:2",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 28.38758402504027
+  },
+  {
+   "reciter": "Mohammad_al_Tablaway_64kbps",
+   "style": "murattal",
+   "ayah": "113:3",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 41.26116703264415
+  },
+  {
+   "reciter": "Mohammad_al_Tablaway_64kbps",
+   "style": "murattal",
+   "ayah": "113:4",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 44.92879088502377
+  },
+  {
+   "reciter": "Mohammad_al_Tablaway_64kbps",
+   "style": "murattal",
+   "ayah": "113:5",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 39.070333004929125
+  },
+  {
+   "reciter": "Mohammad_al_Tablaway_64kbps",
+   "style": "murattal",
+   "ayah": "114:1",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 41.64041706826538
+  },
+  {
+   "reciter": "Mohammad_al_Tablaway_64kbps",
+   "style": "murattal",
+   "ayah": "114:2",
+   "words": 2,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 29.179709032177925
+  },
+  {
+   "reciter": "Mohammad_al_Tablaway_64kbps",
+   "style": "murattal",
+   "ayah": "114:3",
+   "words": 2,
+   "flagged": 1,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 31.90270799677819
+  },
+  {
+   "reciter": "Mohammad_al_Tablaway_64kbps",
+   "style": "murattal",
+   "ayah": "114:4",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.9333333333333333,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 48.85958391241729
+  },
+  {
+   "reciter": "Mohammad_al_Tablaway_64kbps",
+   "style": "murattal",
+   "ayah": "114:5",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 53.27479215338826
+  },
+  {
+   "reciter": "Mohammad_al_Tablaway_64kbps",
+   "style": "murattal",
+   "ayah": "114:6",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": false,
+   "ms": 44.38029194716364
+  },
+  {
+   "reciter": "Muhammad_Ayyoub_64kbps",
+   "style": "murattal",
+   "ayah": "1:1",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 34.564125002361834
+  },
+  {
+   "reciter": "Muhammad_Ayyoub_64kbps",
+   "style": "murattal",
+   "ayah": "1:2",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 35.38341692183167
+  },
+  {
+   "reciter": "Muhammad_Ayyoub_64kbps",
+   "style": "murattal",
+   "ayah": "1:3",
+   "words": 2,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": false,
+   "ms": 25.51108307670802
+  },
+  {
+   "reciter": "Muhammad_Ayyoub_64kbps",
+   "style": "murattal",
+   "ayah": "1:4",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 26.32937498856336
+  },
+  {
+   "reciter": "Muhammad_Ayyoub_64kbps",
+   "style": "murattal",
+   "ayah": "1:5",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 34.78550002910197
+  },
+  {
+   "reciter": "Muhammad_Ayyoub_64kbps",
+   "style": "murattal",
+   "ayah": "1:6",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 30.416626017540693
+  },
+  {
+   "reciter": "Muhammad_Ayyoub_64kbps",
+   "style": "murattal",
+   "ayah": "1:7",
+   "words": 9,
+   "flagged": 1,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 91.00099990610033
+  },
+  {
+   "reciter": "Muhammad_Ayyoub_64kbps",
+   "style": "murattal",
+   "ayah": "2:1",
+   "words": 1,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 43.968292069621384
+  },
+  {
+   "reciter": "Muhammad_Ayyoub_64kbps",
+   "style": "murattal",
+   "ayah": "2:2",
+   "words": 7,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.9615384615384616,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 63.32937499973923
+  },
+  {
+   "reciter": "Muhammad_Ayyoub_64kbps",
+   "style": "murattal",
+   "ayah": "2:5",
+   "words": 8,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 75.79975004773587
+  },
+  {
+   "reciter": "Muhammad_Ayyoub_64kbps",
+   "style": "murattal",
+   "ayah": "36:1",
+   "words": 1,
+   "flagged": 1,
+   "flagged_basic": 1,
+   "sim": 0.8,
+   "mismatch": false,
+   "found_ok": false,
+   "ms": 25.262707960791886
+  },
+  {
+   "reciter": "Muhammad_Ayyoub_64kbps",
+   "style": "murattal",
+   "ayah": "67:1",
+   "words": 9,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 60.73658401146531
+  },
+  {
+   "reciter": "Muhammad_Ayyoub_64kbps",
+   "style": "murattal",
+   "ayah": "67:2",
+   "words": 11,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.9795918367346939,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 91.02333302143961
+  },
+  {
+   "reciter": "Muhammad_Ayyoub_64kbps",
+   "style": "murattal",
+   "ayah": "97:1",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 43.64370787516236
+  },
+  {
+   "reciter": "Muhammad_Ayyoub_64kbps",
+   "style": "murattal",
+   "ayah": "97:2",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 34.800958004780114
+  },
+  {
+   "reciter": "Muhammad_Ayyoub_64kbps",
+   "style": "murattal",
+   "ayah": "97:3",
+   "words": 6,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 35.60033394023776
+  },
+  {
+   "reciter": "Muhammad_Ayyoub_64kbps",
+   "style": "murattal",
+   "ayah": "97:4",
+   "words": 9,
+   "flagged": 1,
+   "flagged_basic": 1,
+   "sim": 0.9696969696969697,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 73.30491591710597
+  },
+  {
+   "reciter": "Muhammad_Ayyoub_64kbps",
+   "style": "murattal",
+   "ayah": "97:5",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 31.264291028492153
+  },
+  {
+   "reciter": "Muhammad_Ayyoub_64kbps",
+   "style": "murattal",
+   "ayah": "103:1",
+   "words": 1,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.8,
+   "mismatch": false,
+   "found_ok": false,
+   "ms": 16.327249933965504
+  },
+  {
+   "reciter": "Muhammad_Ayyoub_64kbps",
+   "style": "murattal",
+   "ayah": "103:2",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 31.65516594890505
+  },
+  {
+   "reciter": "Muhammad_Ayyoub_64kbps",
+   "style": "murattal",
+   "ayah": "103:3",
+   "words": 9,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 68.709124927409
+  },
+  {
+   "reciter": "Muhammad_Ayyoub_64kbps",
+   "style": "murattal",
+   "ayah": "108:1",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 34.143708064220846
+  },
+  {
+   "reciter": "Muhammad_Ayyoub_64kbps",
+   "style": "murattal",
+   "ayah": "108:2",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 22.80887507367879
+  },
+  {
+   "reciter": "Muhammad_Ayyoub_64kbps",
+   "style": "murattal",
+   "ayah": "108:3",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 27.08954201079905
+  },
+  {
+   "reciter": "Muhammad_Ayyoub_64kbps",
+   "style": "murattal",
+   "ayah": "112:1",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 22.44058297947049
+  },
+  {
+   "reciter": "Muhammad_Ayyoub_64kbps",
+   "style": "murattal",
+   "ayah": "112:2",
+   "words": 2,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 18.881541909649968
+  },
+  {
+   "reciter": "Muhammad_Ayyoub_64kbps",
+   "style": "murattal",
+   "ayah": "112:3",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 22.649292019195855
+  },
+  {
+   "reciter": "Muhammad_Ayyoub_64kbps",
+   "style": "murattal",
+   "ayah": "112:4",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 27.953292010352015
+  },
+  {
+   "reciter": "Muhammad_Ayyoub_64kbps",
+   "style": "murattal",
+   "ayah": "113:1",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 24.260001024231315
+  },
+  {
+   "reciter": "Muhammad_Ayyoub_64kbps",
+   "style": "murattal",
+   "ayah": "113:2",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 24.230416980572045
+  },
+  {
+   "reciter": "Muhammad_Ayyoub_64kbps",
+   "style": "murattal",
+   "ayah": "113:3",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 31.629790901206434
+  },
+  {
+   "reciter": "Muhammad_Ayyoub_64kbps",
+   "style": "murattal",
+   "ayah": "113:4",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 35.23187595419586
+  },
+  {
+   "reciter": "Muhammad_Ayyoub_64kbps",
+   "style": "murattal",
+   "ayah": "113:5",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 30.61266685836017
+  },
+  {
+   "reciter": "Muhammad_Ayyoub_64kbps",
+   "style": "murattal",
+   "ayah": "114:1",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 33.04425103124231
+  },
+  {
+   "reciter": "Muhammad_Ayyoub_64kbps",
+   "style": "murattal",
+   "ayah": "114:2",
+   "words": 2,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 24.97791708447039
+  },
+  {
+   "reciter": "Muhammad_Ayyoub_64kbps",
+   "style": "murattal",
+   "ayah": "114:3",
+   "words": 2,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 27.266748948022723
+  },
+  {
+   "reciter": "Muhammad_Ayyoub_64kbps",
+   "style": "murattal",
+   "ayah": "114:4",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 38.79829193465412
+  },
+  {
+   "reciter": "Muhammad_Ayyoub_64kbps",
+   "style": "murattal",
+   "ayah": "114:5",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 44.245208031497896
+  },
+  {
+   "reciter": "Muhammad_Ayyoub_64kbps",
+   "style": "murattal",
+   "ayah": "114:6",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": false,
+   "ms": 35.31637496780604
+  },
+  {
+   "reciter": "Saood_ash-Shuraym_64kbps",
+   "style": "murattal",
+   "ayah": "1:1",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 21.252501057460904
+  },
+  {
+   "reciter": "Saood_ash-Shuraym_64kbps",
+   "style": "murattal",
+   "ayah": "1:2",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 23.68274994660169
+  },
+  {
+   "reciter": "Saood_ash-Shuraym_64kbps",
+   "style": "murattal",
+   "ayah": "1:3",
+   "words": 2,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": false,
+   "ms": 20.352876046672463
+  },
+  {
+   "reciter": "Saood_ash-Shuraym_64kbps",
+   "style": "murattal",
+   "ayah": "1:4",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 19.897958962246776
+  },
+  {
+   "reciter": "Saood_ash-Shuraym_64kbps",
+   "style": "murattal",
+   "ayah": "1:5",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 27.82966708764434
+  },
+  {
+   "reciter": "Saood_ash-Shuraym_64kbps",
+   "style": "murattal",
+   "ayah": "1:6",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 22.891583968885243
+  },
+  {
+   "reciter": "Saood_ash-Shuraym_64kbps",
+   "style": "murattal",
+   "ayah": "1:7",
+   "words": 9,
+   "flagged": 1,
+   "flagged_basic": 0,
+   "sim": 0.8863636363636364,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 80.57783299591392
+  },
+  {
+   "reciter": "Saood_ash-Shuraym_64kbps",
+   "style": "murattal",
+   "ayah": "2:1",
+   "words": 1,
+   "flagged": 1,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 32.37999905832112
+  },
+  {
+   "reciter": "Saood_ash-Shuraym_64kbps",
+   "style": "murattal",
+   "ayah": "2:2",
+   "words": 7,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 34.86062493175268
+  },
+  {
+   "reciter": "Saood_ash-Shuraym_64kbps",
+   "style": "murattal",
+   "ayah": "2:5",
+   "words": 8,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 50.02883402630687
+  },
+  {
+   "reciter": "Saood_ash-Shuraym_64kbps",
+   "style": "murattal",
+   "ayah": "36:1",
+   "words": 1,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.6,
+   "mismatch": false,
+   "found_ok": false,
+   "ms": 17.666540923528373
+  },
+  {
+   "reciter": "Saood_ash-Shuraym_64kbps",
+   "style": "murattal",
+   "ayah": "67:1",
+   "words": 9,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 45.565416919998825
+  },
+  {
+   "reciter": "Saood_ash-Shuraym_64kbps",
+   "style": "murattal",
+   "ayah": "67:2",
+   "words": 11,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 66.61266705486923
+  },
+  {
+   "reciter": "Saood_ash-Shuraym_64kbps",
+   "style": "murattal",
+   "ayah": "97:1",
+   "words": 5,
+   "flagged": 1,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 25.53412492852658
+  },
+  {
+   "reciter": "Saood_ash-Shuraym_64kbps",
+   "style": "murattal",
+   "ayah": "97:2",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 22.788625094108284
+  },
+  {
+   "reciter": "Saood_ash-Shuraym_64kbps",
+   "style": "murattal",
+   "ayah": "97:3",
+   "words": 6,
+   "flagged": 1,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 25.292251026257873
+  },
+  {
+   "reciter": "Saood_ash-Shuraym_64kbps",
+   "style": "murattal",
+   "ayah": "97:4",
+   "words": 9,
+   "flagged": 1,
+   "flagged_basic": 0,
+   "sim": 0.9696969696969697,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 46.51487502269447
+  },
+  {
+   "reciter": "Saood_ash-Shuraym_64kbps",
+   "style": "murattal",
+   "ayah": "97:5",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.9444444444444444,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 25.262749870307744
+  },
+  {
+   "reciter": "Saood_ash-Shuraym_64kbps",
+   "style": "murattal",
+   "ayah": "103:1",
+   "words": 1,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 12.273167027160525
+  },
+  {
+   "reciter": "Saood_ash-Shuraym_64kbps",
+   "style": "murattal",
+   "ayah": "103:2",
+   "words": 4,
+   "flagged": 1,
+   "flagged_basic": 1,
+   "sim": 0.7857142857142857,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 22.510666050948203
+  },
+  {
+   "reciter": "Saood_ash-Shuraym_64kbps",
+   "style": "murattal",
+   "ayah": "103:3",
+   "words": 9,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.975609756097561,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 55.02033303491771
+  },
+  {
+   "reciter": "Saood_ash-Shuraym_64kbps",
+   "style": "murattal",
+   "ayah": "108:1",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.9333333333333333,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 21.040040999650955
+  },
+  {
+   "reciter": "Saood_ash-Shuraym_64kbps",
+   "style": "murattal",
+   "ayah": "108:2",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 18.347416073083878
+  },
+  {
+   "reciter": "Saood_ash-Shuraym_64kbps",
+   "style": "murattal",
+   "ayah": "108:3",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 23.63137505017221
+  },
+  {
+   "reciter": "Saood_ash-Shuraym_64kbps",
+   "style": "murattal",
+   "ayah": "112:1",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 18.30404216889292
+  },
+  {
+   "reciter": "Saood_ash-Shuraym_64kbps",
+   "style": "murattal",
+   "ayah": "112:2",
+   "words": 2,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.8571428571428572,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 15.893499949015677
+  },
+  {
+   "reciter": "Saood_ash-Shuraym_64kbps",
+   "style": "murattal",
+   "ayah": "112:3",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 18.843666999600828
+  },
+  {
+   "reciter": "Saood_ash-Shuraym_64kbps",
+   "style": "murattal",
+   "ayah": "112:4",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 23.481000098399818
+  },
+  {
+   "reciter": "Saood_ash-Shuraym_64kbps",
+   "style": "murattal",
+   "ayah": "113:1",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 18.31504190340638
+  },
+  {
+   "reciter": "Saood_ash-Shuraym_64kbps",
+   "style": "murattal",
+   "ayah": "113:2",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 17.925665946677327
+  },
+  {
+   "reciter": "Saood_ash-Shuraym_64kbps",
+   "style": "murattal",
+   "ayah": "113:3",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.9411764705882353,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 24.34912498574704
+  },
+  {
+   "reciter": "Saood_ash-Shuraym_64kbps",
+   "style": "murattal",
+   "ayah": "113:4",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 26.77883394062519
+  },
+  {
+   "reciter": "Saood_ash-Shuraym_64kbps",
+   "style": "murattal",
+   "ayah": "113:5",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.9375,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 24.336083908565342
+  },
+  {
+   "reciter": "Saood_ash-Shuraym_64kbps",
+   "style": "murattal",
+   "ayah": "114:1",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 23.41250004246831
+  },
+  {
+   "reciter": "Saood_ash-Shuraym_64kbps",
+   "style": "murattal",
+   "ayah": "114:2",
+   "words": 2,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 17.676499905064702
+  },
+  {
+   "reciter": "Saood_ash-Shuraym_64kbps",
+   "style": "murattal",
+   "ayah": "114:3",
+   "words": 2,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 18.598292022943497
+  },
+  {
+   "reciter": "Saood_ash-Shuraym_64kbps",
+   "style": "murattal",
+   "ayah": "114:4",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 25.12150106485933
+  },
+  {
+   "reciter": "Saood_ash-Shuraym_64kbps",
+   "style": "murattal",
+   "ayah": "114:5",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 25.48979187849909
+  },
+  {
+   "reciter": "Saood_ash-Shuraym_64kbps",
+   "style": "murattal",
+   "ayah": "114:6",
+   "words": 3,
+   "flagged": 1,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": false,
+   "ms": 23.926291964016855
+  },
+  {
+   "reciter": "Yasser_Ad-Dussary_128kbps",
+   "style": "murattal",
+   "ayah": "1:1",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 22.899665986187756
+  },
+  {
+   "reciter": "Yasser_Ad-Dussary_128kbps",
+   "style": "murattal",
+   "ayah": "1:2",
+   "words": 4,
+   "flagged": 1,
+   "flagged_basic": 1,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 33.1609999993816
+  },
+  {
+   "reciter": "Yasser_Ad-Dussary_128kbps",
+   "style": "murattal",
+   "ayah": "1:3",
+   "words": 2,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": false,
+   "ms": 32.7004591235891
+  },
+  {
+   "reciter": "Yasser_Ad-Dussary_128kbps",
+   "style": "murattal",
+   "ayah": "1:4",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 31.13087499514222
+  },
+  {
+   "reciter": "Yasser_Ad-Dussary_128kbps",
+   "style": "murattal",
+   "ayah": "1:5",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 35.848707892000675
+  },
+  {
+   "reciter": "Yasser_Ad-Dussary_128kbps",
+   "style": "murattal",
+   "ayah": "1:6",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 20.27895802166313
+  },
+  {
+   "reciter": "Yasser_Ad-Dussary_128kbps",
+   "style": "murattal",
+   "ayah": "1:7",
+   "words": 9,
+   "flagged": 1,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 83.53712607640773
+  },
+  {
+   "reciter": "Yasser_Ad-Dussary_128kbps",
+   "style": "murattal",
+   "ayah": "2:1",
+   "words": 1,
+   "flagged": 1,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 46.26870795618743
+  },
+  {
+   "reciter": "Yasser_Ad-Dussary_128kbps",
+   "style": "murattal",
+   "ayah": "2:2",
+   "words": 7,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 43.431124882772565
+  },
+  {
+   "reciter": "Yasser_Ad-Dussary_128kbps",
+   "style": "murattal",
+   "ayah": "2:5",
+   "words": 8,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 57.87416605744511
+  },
+  {
+   "reciter": "Yasser_Ad-Dussary_128kbps",
+   "style": "murattal",
+   "ayah": "36:1",
+   "words": 1,
+   "flagged": 1,
+   "flagged_basic": 1,
+   "sim": 0.8,
+   "mismatch": false,
+   "found_ok": false,
+   "ms": 25.970958056859672
+  },
+  {
+   "reciter": "Yasser_Ad-Dussary_128kbps",
+   "style": "murattal",
+   "ayah": "67:1",
+   "words": 9,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 49.153750063851476
+  },
+  {
+   "reciter": "Yasser_Ad-Dussary_128kbps",
+   "style": "murattal",
+   "ayah": "67:2",
+   "words": 11,
+   "flagged": 1,
+   "flagged_basic": 0,
+   "sim": 0.9795918367346939,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 80.04129107575864
+  },
+  {
+   "reciter": "Yasser_Ad-Dussary_128kbps",
+   "style": "murattal",
+   "ayah": "97:1",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 39.003791054710746
+  },
+  {
+   "reciter": "Yasser_Ad-Dussary_128kbps",
+   "style": "murattal",
+   "ayah": "97:2",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 31.70779102947563
+  },
+  {
+   "reciter": "Yasser_Ad-Dussary_128kbps",
+   "style": "murattal",
+   "ayah": "97:3",
+   "words": 6,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 29.07733293250203
+  },
+  {
+   "reciter": "Yasser_Ad-Dussary_128kbps",
+   "style": "murattal",
+   "ayah": "97:4",
+   "words": 0,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.388235294117647,
+   "mismatch": true,
+   "found_ok": false,
+   "ms": 125.8883330738172
+  },
+  {
+   "reciter": "Yasser_Ad-Dussary_128kbps",
+   "style": "murattal",
+   "ayah": "97:5",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 29.80920800473541
+  },
+  {
+   "reciter": "Yasser_Ad-Dussary_128kbps",
+   "style": "murattal",
+   "ayah": "103:1",
+   "words": 1,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.8333333333333334,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 13.730041100643575
+  },
+  {
+   "reciter": "Yasser_Ad-Dussary_128kbps",
+   "style": "murattal",
+   "ayah": "103:2",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 25.028917007148266
+  },
+  {
+   "reciter": "Yasser_Ad-Dussary_128kbps",
+   "style": "murattal",
+   "ayah": "103:3",
+   "words": 11,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.803921568627451,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 77.12695805821568
+  },
+  {
+   "reciter": "Yasser_Ad-Dussary_128kbps",
+   "style": "murattal",
+   "ayah": "108:1",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 28.510374948382378
+  },
+  {
+   "reciter": "Yasser_Ad-Dussary_128kbps",
+   "style": "murattal",
+   "ayah": "108:2",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 19.115624949336052
+  },
+  {
+   "reciter": "Yasser_Ad-Dussary_128kbps",
+   "style": "murattal",
+   "ayah": "108:3",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 0.9333333333333333,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 24.87795799970627
+  },
+  {
+   "reciter": "Yasser_Ad-Dussary_128kbps",
+   "style": "murattal",
+   "ayah": "112:1",
+   "words": 4,
+   "flagged": 1,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 18.939334084279835
+  },
+  {
+   "reciter": "Yasser_Ad-Dussary_128kbps",
+   "style": "murattal",
+   "ayah": "112:2",
+   "words": 2,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 16.648333054035902
+  },
+  {
+   "reciter": "Yasser_Ad-Dussary_128kbps",
+   "style": "murattal",
+   "ayah": "112:3",
+   "words": 4,
+   "flagged": 1,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 20.329123944975436
+  },
+  {
+   "reciter": "Yasser_Ad-Dussary_128kbps",
+   "style": "murattal",
+   "ayah": "112:4",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 24.43412400316447
+  },
+  {
+   "reciter": "Yasser_Ad-Dussary_128kbps",
+   "style": "murattal",
+   "ayah": "113:1",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 20.571458037011325
+  },
+  {
+   "reciter": "Yasser_Ad-Dussary_128kbps",
+   "style": "murattal",
+   "ayah": "113:2",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 19.84633388929069
+  },
+  {
+   "reciter": "Yasser_Ad-Dussary_128kbps",
+   "style": "murattal",
+   "ayah": "113:3",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 25.98708204459399
+  },
+  {
+   "reciter": "Yasser_Ad-Dussary_128kbps",
+   "style": "murattal",
+   "ayah": "113:4",
+   "words": 5,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 28.799501014873385
+  },
+  {
+   "reciter": "Yasser_Ad-Dussary_128kbps",
+   "style": "murattal",
+   "ayah": "113:5",
+   "words": 5,
+   "flagged": 1,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 31.48850006982684
+  },
+  {
+   "reciter": "Yasser_Ad-Dussary_128kbps",
+   "style": "murattal",
+   "ayah": "114:1",
+   "words": 4,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 31.977374921552837
+  },
+  {
+   "reciter": "Yasser_Ad-Dussary_128kbps",
+   "style": "murattal",
+   "ayah": "114:2",
+   "words": 2,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 25.526833022013307
+  },
+  {
+   "reciter": "Yasser_Ad-Dussary_128kbps",
+   "style": "murattal",
+   "ayah": "114:3",
+   "words": 2,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 22.353374981321394
+  },
+  {
+   "reciter": "Yasser_Ad-Dussary_128kbps",
+   "style": "murattal",
+   "ayah": "114:4",
+   "words": 4,
+   "flagged": 1,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 37.82812494318932
+  },
+  {
+   "reciter": "Yasser_Ad-Dussary_128kbps",
+   "style": "murattal",
+   "ayah": "114:5",
+   "words": 5,
+   "flagged": 1,
+   "flagged_basic": 0,
+   "sim": 0.9444444444444444,
+   "mismatch": false,
+   "found_ok": true,
+   "ms": 35.53491702768952
+  },
+  {
+   "reciter": "Yasser_Ad-Dussary_128kbps",
+   "style": "murattal",
+   "ayah": "114:6",
+   "words": 3,
+   "flagged": 0,
+   "flagged_basic": 0,
+   "sim": 1.0,
+   "mismatch": false,
+   "found_ok": false,
+   "ms": 31.594207976013422
+  }
+ ],
+ "flagged": [
+  {
+   "reciter": "Abdul_Basit_Mujawwad_128kbps",
+   "ayah": "1:7",
+   "word": "ٱلضَّآلِّينَ",
+   "heard": "صِرَااطَللَذِۦۦنَءَنعَمتَعَلَيهِمغَيرِلمَغضُۥۥبِعَلَيهِموَلَضضَاااللِۦۦۦۦن",
+   "rules": [
+    "LazemMaddRule"
+   ],
+   "sev": [
+    "khafi"
+   ],
+   "msgs": [
+    "المد اللازم: ثلاث حركات بدل ست حركات"
+   ]
+  },
+  {
+   "reciter": "Abdul_Basit_Mujawwad_128kbps",
+   "ayah": "36:1",
+   "word": "يسٓ",
+   "heard": "يَااسِۦۦۦۦم",
+   "rules": [
+    "dropped"
+   ],
+   "sev": [
+    "jali"
+   ],
+   "msgs": [
+    "سقط حرف: ۦن"
+   ]
+  },
+  {
+   "reciter": "Abdul_Basit_Mujawwad_128kbps",
+   "ayah": "97:1",
+   "word": "إِنَّآ",
+   "heard": "ءِنننمَااااءَںںںزَلنَااهُفِۦۦلَيلَتِلقَدڇر",
+   "rules": [
+    "ghunnah"
+   ],
+   "sev": [
+    "khafi"
+   ],
+   "msgs": [
+    "الغنة ناقصة: أطِل الغنة حركتين"
+   ]
+  },
+  {
+   "reciter": "Abdul_Basit_Mujawwad_128kbps",
+   "ayah": "108:2",
+   "word": "لِرَبِّكَ",
+   "heard": "فَصَللِبِرَببِكَوَنحَر",
+   "rules": [
+    "letter"
+   ],
+   "sev": [
+    "jali"
+   ],
+   "msgs": [
+    "نطقتَ ب بدل ل"
+   ]
+  },
+  {
+   "reciter": "Abdul_Basit_Mujawwad_128kbps",
+   "ayah": "113:3",
+   "word": "غَاسِقٍ",
+   "heard": "وَمِںںںشَررِضَااسِقِنءِذَااوَقَبڇ",
+   "rules": [
+    "letter"
+   ],
+   "sev": [
+    "jali"
+   ],
+   "msgs": [
+    "نطقتَ ض بدل غ"
+   ]
+  },
+  {
+   "reciter": "Abdul_Basit_Mujawwad_128kbps",
+   "ayah": "114:4",
+   "word": "ٱلْوَسْوَاسِ",
+   "heard": "مِںںںشَررِۦۦوَسوَااتِلخَننننَااااس",
+   "rules": [
+    "letter"
+   ],
+   "sev": [
+    "jali"
+   ],
+   "msgs": [
+    "نطقتَ ت بدل س"
+   ]
+  },
+  {
+   "reciter": "Abdul_Basit_Murattal_64kbps",
+   "ayah": "36:1",
+   "word": "يسٓ",
+   "heard": "يَااسِۦۦۦن",
+   "rules": [
+    "LazemMaddRule"
+   ],
+   "sev": [
+    "khafi"
+   ],
+   "msgs": [
+    "المد اللازم: ثلاث حركات بدل ست حركات"
+   ]
+  },
+  {
+   "reciter": "Abdurrahmaan_As-Sudais_64kbps",
+   "ayah": "2:5",
+   "word": "هُمُ",
+   "heard": "ءُلَااااءِكَعَلَااهُدَممممِررَببِهِموَءُلَاااءِكَءُُۥۥمُفلِحُۥۥن",
+   "rules": [
+    "letter"
+   ],
+   "sev": [
+    "jali"
+   ],
+   "msgs": [
+    "نطقتَ ء بدل ه"
+   ]
+  },
+  {
+   "reciter": "Abdurrahmaan_As-Sudais_64kbps",
+   "ayah": "67:2",
+   "word": "عَمَلًۭا",
+   "heard": "ءَللَذِۦۦخَلَقَلمَوتَوَلحَيَااتَلِيَبڇلُوَكُمءَييُكُمءَحسَنُعَمَلَااوَهُوَلعَزِۦۦزُلغَفُۥۥۥۥر",
+   "rules": [
+    "idgham_ghunnah"
+   ],
+   "sev": [
+    "khafi"
+   ],
+   "msgs": [
+    "إدغام بغنة: الغنة ناقصة"
+   ]
+  },
+  {
+   "reciter": "Abdurrahmaan_As-Sudais_64kbps",
+   "ayah": "97:5",
+   "word": "مَطْلَعِ",
+   "heard": "سَلَاامُنهِيَحَتتَاامَطَاالَعِلفَااجُر",
+   "rules": [
+    "qalqalah",
+    "added"
+   ],
+   "sev": [
+    "khafi",
+    "jali"
+   ],
+   "msgs": [
+    "القلقلة غير ظاهرة على ط",
+    "زيادة: َا"
+   ]
+  },
+  {
+   "reciter": "Abdurrahmaan_As-Sudais_64kbps",
+   "ayah": "97:5",
+   "word": "ٱلْفَجْرِ",
+   "heard": "سَلَاامُنهِيَحَتتَاامَطَاالَعِلفَااجُر",
+   "rules": [
+    "qalqalah"
+   ],
+   "sev": [
+    "khafi"
+   ],
+   "msgs": [
+    "القلقلة غير ظاهرة على ج"
+   ]
+  },
+  {
+   "reciter": "Abdurrahmaan_As-Sudais_64kbps",
+   "ayah": "103:3",
+   "word": "ٱلَّذِينَ",
+   "heard": "ءِللَللَذِۦۦنَءَاامَنُۥۥوَعَمِلُصصَاالِحَااااتءِللَللَذِۦۦنَءَاامَنُۥۥوَعَمِلُصصَاالِحَااتِوَتَوَااصَوبِلحَققِوَتَوَااصَوبِصصَاابِر",
+   "rules": [
+    "added"
+   ],
+   "sev": [
+    "jali"
+   ],
+   "msgs": [
+    "زيادة: ِلل"
+   ]
+  },
+  {
+   "reciter": "Abdurrahmaan_As-Sudais_64kbps",
+   "ayah": "103:3",
+   "word": "بِٱلصَّبْرِ",
+   "heard": "ءِللَللَذِۦۦنَءَاامَنُۥۥوَعَمِلُصصَاالِحَااااتءِللَللَذِۦۦنَءَاامَنُۥۥوَعَمِلُصصَاالِحَااتِوَتَوَااصَوبِلحَققِوَتَوَااصَوبِصصَاابِر",
+   "rules": [
+    "qalqalah"
+   ],
+   "sev": [
+    "khafi"
+   ],
+   "msgs": [
+    "القلقلة غير ظاهرة على ب"
+   ]
+  },
+  {
+   "reciter": "Abdurrahmaan_As-Sudais_64kbps",
+   "ayah": "113:4",
+   "word": "ٱلنَّفَّـٰثَـٰتِ",
+   "heard": "وَمِںںںشَررِنننَففَااثَااتِفِلعُقَد",
+   "rules": [
+    "ghunnah"
+   ],
+   "sev": [
+    "khafi"
+   ],
+   "msgs": [
+    "الغنة ناقصة: أطِل الغنة حركتين"
+   ]
+  },
+  {
+   "reciter": "Alafasy_64kbps",
+   "ayah": "2:1",
+   "word": "الٓمٓ",
+   "heard": "ءَلِفلَاااممممِۦۦۦۦم",
+   "rules": [
+    "LazemMaddRule"
+   ],
+   "sev": [
+    "khafi"
+   ],
+   "msgs": [
+    "المد اللازم: ثلاث حركات بدل ست حركات"
+   ]
+  },
+  {
+   "reciter": "Alafasy_64kbps",
+   "ayah": "36:1",
+   "word": "يسٓ",
+   "heard": "يَااسِۦۦۦۦم",
+   "rules": [
+    "dropped"
+   ],
+   "sev": [
+    "jali"
+   ],
+   "msgs": [
+    "سقط حرف: ۦن"
+   ]
+  },
+  {
+   "reciter": "Alafasy_64kbps",
+   "ayah": "97:2",
+   "word": "ٱلْقَدْرِ",
+   "heard": "وَمَااااءَدڇرَااكَمَاالَيلَتُلقَدر",
+   "rules": [
+    "qalqalah"
+   ],
+   "sev": [
+    "khafi"
+   ],
+   "msgs": [
+    "القلقلة غير ظاهرة على د"
+   ]
+  },
+  {
+   "reciter": "Ali_Jaber_64kbps",
+   "ayah": "1:7",
+   "word": "ٱلْمَغْضُوبِ",
+   "heard": "صِرَااطَللَذِۦۦنَءَنعَمتَعَلَيهِمغَيرِلمَعضُۥۥبِعَلَيهِموَلَضضَااااللِۦۦۦۦن",
+   "rules": [
+    "letter"
+   ],
+   "sev": [
+    "jali"
+   ],
+   "msgs": [
+    "نطقتَ ع بدل غ"
+   ]
+  },
+  {
+   "reciter": "Ali_Jaber_64kbps",
+   "ayah": "36:1",
+   "word": "يسٓ",
+   "heard": "يَااسِۦۦۦۦم",
+   "rules": [
+    "dropped"
+   ],
+   "sev": [
+    "jali"
+   ],
+   "msgs": [
+    "سقط حرف: ۦن"
+   ]
+  },
+  {
+   "reciter": "Ayman_Sowaid_64kbps",
+   "ayah": "1:7",
+   "word": "ٱلضَّآلِّينَ",
+   "heard": "صِرَااطَللَذِۦۦنَءَنعَمتَعَلَيهِمغَيرِلمَغضُۥۥبِعَلَيهِموَلَضضَاااللِۦۦۦۦن",
+   "rules": [
+    "LazemMaddRule"
+   ],
+   "sev": [
+    "khafi"
+   ],
+   "msgs": [
+    "المد اللازم: ثلاث حركات بدل ست حركات"
+   ]
+  },
+  {
+   "reciter": "Ayman_Sowaid_64kbps",
+   "ayah": "36:1",
+   "word": "يسٓ",
+   "heard": "يَاافِۦۦۦۦم",
+   "rules": [
+    "letter",
+    "dropped"
+   ],
+   "sev": [
+    "jali",
+    "jali"
+   ],
+   "msgs": [
+    "نطقتَ ف بدل س",
+    "سقط حرف: ۦن"
+   ]
+  },
+  {
+   "reciter": "Ayman_Sowaid_64kbps",
+   "ayah": "113:3",
+   "word": "شَرِّ",
+   "heard": "وَمِںںںشَرذِغَااسِقِنءِذَااوَقَبڇ",
+   "rules": [
+    "shadda",
+    "letter"
+   ],
+   "sev": [
+    "jali",
+    "jali"
+   ],
+   "msgs": [
+    "الشدة على ر غير ظاهرة",
+    "نطقتَ ذ بدل ر"
+   ]
+  },
+  {
+   "reciter": "Ayman_Sowaid_64kbps",
+   "ayah": "113:4",
+   "word": "شَرِّ",
+   "heard": "وَمِںںںشَذذِننننَففَاافَااتِفِلعُقَدڇ",
+   "rules": [
+    "letter"
+   ],
+   "sev": [
+    "jali"
+   ],
+   "msgs": [
+    "نطقتَ ذذ بدل رر"
+   ]
+  },
+  {
+   "reciter": "Ayman_Sowaid_64kbps",
+   "ayah": "113:4",
+   "word": "ٱلنَّفَّـٰثَـٰتِ",
+   "heard": "وَمِںںںشَذذِننننَففَاافَااتِفِلعُقَدڇ",
+   "rules": [
+    "letter"
+   ],
+   "sev": [
+    "jali"
+   ],
+   "msgs": [
+    "نطقتَ ف بدل ث"
+   ]
+  },
+  {
+   "reciter": "Hudhaify_64kbps",
+   "ayah": "2:1",
+   "word": "الٓمٓ",
+   "heard": "ءَلِفلَاااااممممِۦۦۦۦن",
+   "rules": [
+    "dropped"
+   ],
+   "sev": [
+    "jali"
+   ],
+   "msgs": [
+    "سقط حرف: ۦم"
+   ]
+  },
+  {
+   "reciter": "Husary_64kbps",
+   "ayah": "2:1",
+   "word": "الٓمٓ",
+   "heard": "ءَلِفلَاااممممِۦۦۦۦم",
+   "rules": [
+    "LazemMaddRule"
+   ],
+   "sev": [
+    "khafi"
+   ],
+   "msgs": [
+    "المد اللازم: ثلاث حركات بدل ست حركات"
+   ]
+  },
+  {
+   "reciter": "Husary_Muallim_128kbps",
+   "ayah": "113:4",
+   "word": "ٱلنَّفَّـٰثَـٰتِ",
+   "heard": "وَمِںںںشَررِنننَففَااثَااتِفِلعُقَدڇ",
+   "rules": [
+    "ghunnah"
+   ],
+   "sev": [
+    "khafi"
+   ],
+   "msgs": [
+    "الغنة ناقصة: أطِل الغنة حركتين"
+   ]
+  },
+  {
+   "reciter": "Khaalid_Abdullaah_al-Qahtaanee_192kbps",
+   "ayah": "2:1",
+   "word": "الٓمٓ",
+   "heard": "ءَلِفلَاااااامممِۦۦۦۦم",
+   "rules": [
+    "ghunnah"
+   ],
+   "sev": [
+    "khafi"
+   ],
+   "msgs": [
+    "الغنة ناقصة: أطِل الغنة حركتين"
+   ]
+  },
+  {
+   "reciter": "Khaalid_Abdullaah_al-Qahtaanee_192kbps",
+   "ayah": "2:2",
+   "word": "فِيهِ",
+   "heard": "ذَاالِكَلكِتَاابُلَاارَيبَفِۦۦۦۦههُدَللِلمُتتَقِۦۦۦۦن",
+   "rules": [
+    "NormalMaddRule"
+   ],
+   "sev": [
+    "khafi"
+   ],
+   "msgs": [
+    "المد الطبيعي: ست حركات بدل حركتان"
+   ]
+  },
+  {
+   "reciter": "Khaalid_Abdullaah_al-Qahtaanee_192kbps",
+   "ayah": "2:5",
+   "word": "هُدًۭى",
+   "heard": "ءُلَااااءِكَعَلَااهُدَمممِررَببِهِموَءُلَااااءِكَهُمُلمُفلِحُۥۥۥۥن",
+   "rules": [
+    "idgham_ghunnah"
+   ],
+   "sev": [
+    "khafi"
+   ],
+   "msgs": [
+    "إدغام بغنة: الغنة ناقصة"
+   ]
+  },
+  {
+   "reciter": "Khaalid_Abdullaah_al-Qahtaanee_192kbps",
+   "ayah": "36:1",
+   "word": "يسٓ",
+   "heard": "َااسِۦۦۦۦم",
+   "rules": [
+    "dropped"
+   ],
+   "sev": [
+    "jali"
+   ],
+   "msgs": [
+    "سقط حرف: ۦن"
+   ]
+  },
+  {
+   "reciter": "Khaalid_Abdullaah_al-Qahtaanee_192kbps",
+   "ayah": "67:2",
+   "word": "عَمَلًۭا",
+   "heard": "ءَللَذِۦۦخَلَقَلمَوتَوَلحَيَااتَلِيَبڇلُوَكُمءَييُكُمءَحسَنُعَمَلَااوَهُوَلعَزِۦۦزُلغَفُۥۥۥۥرء",
+   "rules": [
+    "idgham_ghunnah"
+   ],
+   "sev": [
+    "khafi"
+   ],
+   "msgs": [
+    "إدغام بغنة: الغنة ناقصة"
+   ]
+  },
+  {
+   "reciter": "Khaalid_Abdullaah_al-Qahtaanee_192kbps",
+   "ayah": "97:1",
+   "word": "لَيْلَةِ",
+   "heard": "ءِننننَااااءَںںِںزَلنَااهُفِۦۦلَينَتِلقَدڇر",
+   "rules": [
+    "letter"
+   ],
+   "sev": [
+    "jali"
+   ],
+   "msgs": [
+    "نطقتَ ن بدل ل"
+   ]
+  },
+  {
+   "reciter": "Khaalid_Abdullaah_al-Qahtaanee_192kbps",
+   "ayah": "97:3",
+   "word": "شَهْرٍۢ",
+   "heard": "لَيلَتُلقَدڇرِخَيرُممممِنءَلفِشَه",
+   "rules": [
+    "dropped"
+   ],
+   "sev": [
+    "jali"
+   ],
+   "msgs": [
+    "سقط حرف: ر"
+   ]
+  },
+  {
+   "reciter": "Khaalid_Abdullaah_al-Qahtaanee_192kbps",
+   "ayah": "97:4",
+   "word": "مِّن",
+   "heard": "تَنَززَلُلمَلَااااءِكَتُوَررُۥۥحُفِۦۦهَاابِءِذنِرَببِهِمممِںںںكُللِءَم",
+   "rules": [
+    "ghunnah"
+   ],
+   "sev": [
+    "khafi"
+   ],
+   "msgs": [
+    "الغنة ناقصة: أطِل الغنة حركتين"
+   ]
+  },
+  {
+   "reciter": "Khaalid_Abdullaah_al-Qahtaanee_192kbps",
+   "ayah": "103:2",
+   "word": "خُسْرٍ",
+   "heard": "ءِننننَلءِںںںسَاانَلَفِۦۦخَس",
+   "rules": [
+    "vowel",
+    "dropped"
+   ],
+   "sev": [
+    "jali",
+    "jali"
+   ],
+   "msgs": [
+    "الحركة: فتحة بدل ضمة",
+    "سقط حرف: ر"
+   ]
+  },
+  {
+   "reciter": "Khaalid_Abdullaah_al-Qahtaanee_192kbps",
+   "ayah": "113:4",
+   "word": "ٱلنَّفَّـٰثَـٰتِ",
+   "heard": "وَمِںںںشَررِنننَففَااثَااتِفِلعُقَدڇ",
+   "rules": [
+    "ghunnah"
+   ],
+   "sev": [
+    "khafi"
+   ],
+   "msgs": [
+    "الغنة ناقصة: أطِل الغنة حركتين"
+   ]
+  },
+  {
+   "reciter": "Khaalid_Abdullaah_al-Qahtaanee_192kbps",
+   "ayah": "114:1",
+   "word": "أَعُوذُ",
+   "heard": "قُلءَععُذُبِرَببِننننَااااس",
+   "rules": [
+    "NormalMaddRule"
+   ],
+   "sev": [
+    "khafi"
+   ],
+   "msgs": [
+    "مُدّ حركتين بوضوح"
+   ]
+  },
+  {
+   "reciter": "Maher_AlMuaiqly_64kbps",
+   "ayah": "2:1",
+   "word": "الٓمٓ",
+   "heard": "ءَلِفلَاااممممِۦۦۦن",
+   "rules": [
+    "LazemMaddRule",
+    "LazemMaddRule"
+   ],
+   "sev": [
+    "khafi",
+    "khafi"
+   ],
+   "msgs": [
+    "المد اللازم: ثلاث حركات بدل ست حركات",
+    "المد اللازم: ثلاث حركات بدل ست حركات"
+   ]
+  },
+  {
+   "reciter": "Maher_AlMuaiqly_64kbps",
+   "ayah": "36:1",
+   "word": "يسٓ",
+   "heard": "يَسِۦۦۦم",
+   "rules": [
+    "LazemMaddRule",
+    "dropped"
+   ],
+   "sev": [
+    "khafi",
+    "jali"
+   ],
+   "msgs": [
+    "المد اللازم: ثلاث حركات بدل ست حركات",
+    "سقط حرف: ۦۦن"
+   ]
+  },
+  {
+   "reciter": "Maher_AlMuaiqly_64kbps",
+   "ayah": "67:2",
+   "word": "عَمَلًۭا",
+   "heard": "ءَللَذِۦۦخَلَقَلمَوتَوَلحَيَااتَلِيَبڇلُوَكُمءَييُكُمءَحسَنُعَمَلَااوَهُوَلعَزِۦۦزُلغَفُۥۥر",
+   "rules": [
+    "idgham_ghunnah"
+   ],
+   "sev": [
+    "khafi"
+   ],
+   "msgs": [
+    "إدغام بغنة: الغنة ناقصة"
+   ]
+  },
+  {
+   "reciter": "Maher_AlMuaiqly_64kbps",
+   "ayah": "97:1",
+   "word": "إِنَّآ",
+   "heard": "ءِننَااااءَںںںزَلنَااهُفِۦۦلَيلَتِلقَدڇر",
+   "rules": [
+    "ghunnah"
+   ],
+   "sev": [
+    "khafi"
+   ],
+   "msgs": [
+    "الغنة ناقصة: أطِل الغنة حركتين"
+   ]
+  },
+  {
+   "reciter": "Maher_AlMuaiqly_64kbps",
+   "ayah": "97:4",
+   "word": "مِّن",
+   "heard": "تَنَززَلُلمَلَااااءِكَتُوَررُۥۥحُفِۦۦهَاابِءِذنِرَببِهِمممِںںںكُللِءَم",
+   "rules": [
+    "ghunnah"
+   ],
+   "sev": [
+    "khafi"
+   ],
+   "msgs": [
+    "الغنة ناقصة: أطِل الغنة حركتين"
+   ]
+  },
+  {
+   "reciter": "Maher_AlMuaiqly_64kbps",
+   "ayah": "103:3",
+   "word": "وَتَوَاصَوْا۟",
+   "heard": "ءِللَللَذِۦۦنَءَاامَنُۥۥوَعَمِلُصصَاالِحَااتِوَتَوَااصَوءِللَللَذِۦۦنَءَاامَنُۥۥوَعَمِلُصصَاالِحَااتِوَتَوَااصَوبِلحَققِوَتَوَااصَوبِصصَبڇر",
+   "rules": [
+    "added",
+    "letter"
+   ],
+   "sev": [
+    "jali",
+    "jali"
+   ],
+   "msgs": [
+    "زيادة: ءِللَللَذِۦۦ",
+    "نطقتَ نَ بدل وو"
+   ]
+  },
+  {
+   "reciter": "Maher_AlMuaiqly_64kbps",
+   "ayah": "108:1",
+   "word": "إِنَّآ",
+   "heard": "ءِنننَااااءَعطَِينَااكَلفكَوثَر",
+   "rules": [
+    "ghunnah"
+   ],
+   "sev": [
+    "khafi"
+   ],
+   "msgs": [
+    "الغنة ناقصة: أطِل الغنة حركتين"
+   ]
+  },
+  {
+   "reciter": "Maher_AlMuaiqly_64kbps",
+   "ayah": "113:4",
+   "word": "ٱلنَّفَّـٰثَـٰتِ",
+   "heard": "وَمِںںںشَررِننَففَااثَااتِفِلعُقَدڇ",
+   "rules": [
+    "ghunnah"
+   ],
+   "sev": [
+    "khafi"
+   ],
+   "msgs": [
+    "الغنة ناقصة: أطِل الغنة حركتين"
+   ]
+  },
+  {
+   "reciter": "Minshawy_Mujawwad_64kbps",
+   "ayah": "1:3",
+   "word": "ٱلرَّحْمَـٰنِ",
+   "heard": "فَلحَمدُلِللَااهِرَببِلعَاالَمِۦۦنَرَحمَاامِررَحِۦۦم",
+   "rules": [
+    "shadda"
+   ],
+   "sev": [
+    "jali"
+   ],
+   "msgs": [
+    "الشدة على ر غير ظاهرة"
+   ]
+  },
+  {
+   "reciter": "Minshawy_Mujawwad_64kbps",
+   "ayah": "1:4",
+   "word": "ٱلرَّحِيمِ",
+   "heard": "فءَلحَمدُلِللَااهِرَببِلعَاالَمِۦۦنَررَحمَاانِرَحِۦۦمِمَاالِكِيَومِددِۦۦۦۦن",
+   "rules": [
+    "word"
+   ],
+   "sev": [
+    "jali"
+   ],
+   "msgs": [
+    "لم تُقرأ هذه الكلمة"
+   ]
+  },
+  {
+   "reciter": "Minshawy_Mujawwad_64kbps",
+   "ayah": "2:2",
+   "word": "ٱلْكِتَـٰبُ",
+   "heard": "ذَاالِكَنںںكِتَاابُنَاارغيِۦۦۦمفِۦۦهِهُدَللِلمُتتَقِۦۦۦۦر",
+   "rules": [
+    "letter"
+   ],
+   "sev": [
+    "jali"
+   ],
+   "msgs": [
+    "نطقتَ ں بدل ل"
+   ]
+  },
+  {
+   "reciter": "Minshawy_Mujawwad_64kbps",
+   "ayah": "67:2",
+   "word": "لِيَبْلُوَكُمْ",
+   "heard": "ءَللَذِۦۦخَلَقَلمَوتَوَلحَيَااتَلِيَملُوَكُمءَييُكُمءَحسَنُعَمَلَااوَهُوَلعَذِۦۦزُنغَفُۥۥرل",
+   "rules": [
+    "qalqalah"
+   ],
+   "sev": [
+    "khafi"
+   ],
+   "msgs": [
+    "القلقلة غير ظاهرة على ب"
+   ]
+  },
+  {
+   "reciter": "Minshawy_Mujawwad_64kbps",
+   "ayah": "97:1",
+   "word": "أَنزَلْنَـٰهُ",
+   "heard": "ءِننننَااءَںںںزَمنَااهُفِۦۦلَيلَتِںقَدڇر",
+   "rules": [
+    "letter"
+   ],
+   "sev": [
+    "jali"
+   ],
+   "msgs": [
+    "نطقتَ م بدل ل"
+   ]
+  },
+  {
+   "reciter": "Minshawy_Mujawwad_64kbps",
+   "ayah": "97:1",
+   "word": "ٱلْقَدْرِ",
+   "heard": "ءِننننَااءَںںںزَمنَااهُفِۦۦلَيلَتِںقَدڇر",
+   "rules": [
+    "letter"
+   ],
+   "sev": [
+    "jali"
+   ],
+   "msgs": [
+    "نطقتَ ں بدل ل"
+   ]
+  },
+  {
+   "reciter": "Minshawy_Mujawwad_64kbps",
+   "ayah": "97:2",
+   "word": "وَمَآ",
+   "heard": "وَمَعَءَدڇرَااكَمَاالَيلَتُنقَدڇ",
+   "rules": [
+    "letter"
+   ],
+   "sev": [
+    "jali"
+   ],
+   "msgs": [
+    "نطقتَ عَ بدل اا"
+   ]
+  },
+  {
+   "reciter": "Minshawy_Mujawwad_64kbps",
+   "ayah": "97:2",
+   "word": "ٱلْقَدْرِ",
+   "heard": "وَمَعَءَدڇرَااكَمَاالَيلَتُنقَدڇ",
+   "rules": [
+    "letter",
+    "dropped"
+   ],
+   "sev": [
+    "jali",
+    "jali"
+   ],
+   "msgs": [
+    "نطقتَ ن بدل ل",
+    "سقط حرف: ر"
+   ]
+  },
+  {
+   "reciter": "Minshawy_Mujawwad_64kbps",
+   "ayah": "97:3",
+   "word": "أَلْفِ",
+   "heard": "لَيلَتُلقَدڇرِخَيرُممممِننءَںںںفِشَهر",
+   "rules": [
+    "added",
+    "letter"
+   ],
+   "sev": [
+    "jali",
+    "jali"
+   ],
+   "msgs": [
+    "زيادة: ن",
+    "نطقتَ ں بدل ل"
+   ]
+  },
+  {
+   "reciter": "Minshawy_Mujawwad_64kbps",
+   "ayah": "97:4",
+   "word": "رَبِّهِم",
+   "heard": "فَنَذززَلُممَلَااااءِكَتُوَررُۥۥحُفِۦۦهَاابِءِذنِرَببِذِممممِںںںكُللِءَمرِم",
+   "rules": [
+    "letter"
+   ],
+   "sev": [
+    "jali"
+   ],
+   "msgs": [
+    "نطقتَ ذ بدل ه"
+   ]
+  },
+  {
+   "reciter": "Minshawy_Mujawwad_64kbps",
+   "ayah": "112:2",
+   "word": "ٱلصَّمَدُ",
+   "heard": "لِللَااهُصقَبَدُ",
+   "rules": [
+    "qalqalah"
+   ],
+   "sev": [
+    "khafi"
+   ],
+   "msgs": [
+    "القلقلة غير ظاهرة على د"
+   ]
+  },
+  {
+   "reciter": "Minshawy_Mujawwad_64kbps",
+   "ayah": "112:4",
+   "word": "أَحَدٌۢ",
+   "heard": "وَلَميَكُللَهُۥۥكُفُءَنءَحَب",
+   "rules": [
+    "qalqalah"
+   ],
+   "sev": [
+    "khafi"
+   ],
+   "msgs": [
+    "القلقلة غير ظاهرة على د"
+   ]
+  },
+  {
+   "reciter": "Minshawy_Mujawwad_64kbps",
+   "ayah": "113:1",
+   "word": "ٱلْفَلَقِ",
+   "heard": "قُلءَعُۥۥذُبِرَببِلفَلَقِ",
+   "rules": [
+    "qalqalah",
+    "letter"
+   ],
+   "sev": [
+    "khafi",
+    "jali"
+   ],
+   "msgs": [
+    "القلقلة غير ظاهرة على ق",
+    "نطقتَ ِ بدل ڇ"
+   ]
+  },
+  {
+   "reciter": "Minshawy_Mujawwad_64kbps",
+   "ayah": "113:3",
+   "word": "غَاسِقٍ",
+   "heard": "قَاامِںںںشَررِضَااسِقِنءِذَااوَقَبڇ",
+   "rules": [
+    "letter"
+   ],
+   "sev": [
+    "jali"
+   ],
+   "msgs": [
+    "نطقتَ ض بدل غ"
+   ]
+  },
+  {
+   "reciter": "Minshawy_Mujawwad_64kbps",
+   "ayah": "113:4",
+   "word": "ٱلنَّفَّـٰثَـٰتِ",
+   "heard": "وَمِںںںشَررِننننَففَااتَااتِفِلعُقڇدِ",
+   "rules": [
+    "letter"
+   ],
+   "sev": [
+    "jali"
+   ],
+   "msgs": [
+    "نطقتَ ت بدل ث"
+   ]
+  },
+  {
+   "reciter": "Minshawy_Mujawwad_64kbps",
+   "ayah": "113:5",
+   "word": "حَسَدَ",
+   "heard": "ُمِںںںشَررِحَااسِدِنءِذَااحَسَف",
+   "rules": [
+    "qalqalah"
+   ],
+   "sev": [
+    "khafi"
+   ],
+   "msgs": [
+    "القلقلة غير ظاهرة على د"
+   ]
+  },
+  {
+   "reciter": "Minshawy_Mujawwad_64kbps",
+   "ayah": "114:5",
+   "word": "فِى",
+   "heard": "ءللَذِۦيُوَسوِسُفِلِصُدُۥۥرِننننَااسِ",
+   "rules": [
+    "NormalMaddRule",
+    "letter"
+   ],
+   "sev": [
+    "khafi",
+    "jali"
+   ],
+   "msgs": [
+    "مُدّ حركتين بوضوح",
+    "نطقتَ لِ بدل ۦۦ"
+   ]
+  },
+  {
+   "reciter": "Minshawy_Murattal_128kbps",
+   "ayah": "2:2",
+   "word": "لِّلْمُتَّقِينَ",
+   "heard": "ذَاالِكَلكِتَاابُلَاارَيبَفِۦۦههُدَللِلمُتتَقُۥۥن",
+   "rules": [
+    "AaredMaddRule",
+    "vowel"
+   ],
+   "sev": [
+    "khafi",
+    "jali"
+   ],
+   "msgs": [
+    "مُدّ حركتين بوضوح",
+    "الحركة: ضمة بدل كسرة"
+   ]
+  },
+  {
+   "reciter": "Minshawy_Murattal_128kbps",
+   "ayah": "36:1",
+   "word": "يسٓ",
+   "heard": "يَااسِۦۦۦۦم",
+   "rules": [
+    "dropped"
+   ],
+   "sev": [
+    "jali"
+   ],
+   "msgs": [
+    "سقط حرف: ۦن"
+   ]
+  },
+  {
+   "reciter": "Mohammad_al_Tablaway_64kbps",
+   "ayah": "2:1",
+   "word": "الٓمٓ",
+   "heard": "ءَلِفلَااااممممِۦۦِۦم",
+   "rules": [
+    "LazemMaddRule"
+   ],
+   "sev": [
+    "khafi"
+   ],
+   "msgs": [
+    "المد اللازم: حركتان بدل ست حركات"
+   ]
+  },
+  {
+   "reciter": "Mohammad_al_Tablaway_64kbps",
+   "ayah": "97:2",
+   "word": "ٱلْقَدْرِ",
+   "heard": "وَمَااااءَدڇرَااكَمَاالَيلَتُلقَدر",
+   "rules": [
+    "qalqalah"
+   ],
+   "sev": [
+    "khafi"
+   ],
+   "msgs": [
+    "القلقلة غير ظاهرة على د"
+   ]
+  },
+  {
+   "reciter": "Mohammad_al_Tablaway_64kbps",
+   "ayah": "97:4",
+   "word": "أَمْرٍۢ",
+   "heard": "تَنَززَلُلمَلَااااءِكَتوَررُۥۥحُفِۦۦهَاابِءِذنِرَببِهِممممِںںںكُللِءَم",
+   "rules": [
+    "dropped"
+   ],
+   "sev": [
+    "jali"
+   ],
+   "msgs": [
+    "سقط حرف: ر"
+   ]
+  },
+  {
+   "reciter": "Mohammad_al_Tablaway_64kbps",
+   "ayah": "97:5",
+   "word": "مَطْلَعِ",
+   "heard": "سَلَاامُنهِيَحَتتَاامَطَلَعِلفَدر",
+   "rules": [
+    "qalqalah",
+    "letter"
+   ],
+   "sev": [
+    "khafi",
+    "jali"
+   ],
+   "msgs": [
+    "القلقلة غير ظاهرة على ط",
+    "نطقتَ َ بدل ڇ"
+   ]
+  },
+  {
+   "reciter": "Mohammad_al_Tablaway_64kbps",
+   "ayah": "97:5",
+   "word": "ٱلْفَجْرِ",
+   "heard": "سَلَاامُنهِيَحَتتَاامَطَلَعِلفَدر",
+   "rules": [
+    "qalqalah"
+   ],
+   "sev": [
+    "khafi"
+   ],
+   "msgs": [
+    "القلقلة غير ظاهرة على ج"
+   ]
+  },
+  {
+   "reciter": "Mohammad_al_Tablaway_64kbps",
+   "ayah": "114:3",
+   "word": "ٱلنَّاسِ",
+   "heard": "ءِلَااهِنننَااااس",
+   "rules": [
+    "ghunnah"
+   ],
+   "sev": [
+    "khafi"
+   ],
+   "msgs": [
+    "الغنة ناقصة: أطِل الغنة حركتين"
+   ]
+  },
+  {
+   "reciter": "Muhammad_Ayyoub_64kbps",
+   "ayah": "1:7",
+   "word": "ٱلضَّآلِّينَ",
+   "heard": "صِرَااطَللَذِۦۦنَءَنعَمتَعَلَيهِمغَيرِلِمَغضضُۥۥبِعَلَيهِموَلَضضَاااللِۦۦۦۦن",
+   "rules": [
+    "LazemMaddRule"
+   ],
+   "sev": [
+    "khafi"
+   ],
+   "msgs": [
+    "المد اللازم: ثلاث حركات بدل ست حركات"
+   ]
+  },
+  {
+   "reciter": "Muhammad_Ayyoub_64kbps",
+   "ayah": "36:1",
+   "word": "يسٓ",
+   "heard": "يَااسِۦۦۦۦۦم",
+   "rules": [
+    "dropped"
+   ],
+   "sev": [
+    "jali"
+   ],
+   "msgs": [
+    "سقط حرف: ن"
+   ]
+  },
+  {
+   "reciter": "Muhammad_Ayyoub_64kbps",
+   "ayah": "97:4",
+   "word": "تَنَزَّلُ",
+   "heard": "تَنَززَنُلِمَلَااااءِكَتُوَررُۥۥحُفِۦۦهَاابِءِذنِرَببِهِممممِںںںكُللِءَمر",
+   "rules": [
+    "letter"
+   ],
+   "sev": [
+    "jali"
+   ],
+   "msgs": [
+    "نطقتَ ن بدل ل"
+   ]
+  },
+  {
+   "reciter": "Saood_ash-Shuraym_64kbps",
+   "ayah": "1:7",
+   "word": "ٱلضَّآلِّينَ",
+   "heard": "صِرَااطَللَذِۦۦنَءَنعَمتَعَلَيهِمغَيرِلمَغضُۥۥبِعَلَيهِموَلَضضَاااللِۦۦۦنءَاامِۦۦۦن",
+   "rules": [
+    "LazemMaddRule"
+   ],
+   "sev": [
+    "khafi"
+   ],
+   "msgs": [
+    "المد اللازم: ثلاث حركات بدل ست حركات"
+   ]
+  },
+  {
+   "reciter": "Saood_ash-Shuraym_64kbps",
+   "ayah": "2:1",
+   "word": "الٓمٓ",
+   "heard": "ءَلِفلَاااممممِۦۦۦۦم",
+   "rules": [
+    "LazemMaddRule"
+   ],
+   "sev": [
+    "khafi"
+   ],
+   "msgs": [
+    "المد اللازم: ثلاث حركات بدل ست حركات"
+   ]
+  },
+  {
+   "reciter": "Saood_ash-Shuraym_64kbps",
+   "ayah": "97:1",
+   "word": "إِنَّآ",
+   "heard": "ءِنننَااءَںںںزَلنَااهُفِۦۦلَيلَتِلقَدڇر",
+   "rules": [
+    "ghunnah"
+   ],
+   "sev": [
+    "khafi"
+   ],
+   "msgs": [
+    "الغنة ناقصة: أطِل الغنة حركتين"
+   ]
+  },
+  {
+   "reciter": "Saood_ash-Shuraym_64kbps",
+   "ayah": "97:3",
+   "word": "خَيْرٌۭ",
+   "heard": "لَيلَتُلقَدڇرِخَيرُمممِنءَلفِشَهر",
+   "rules": [
+    "idgham_ghunnah"
+   ],
+   "sev": [
+    "khafi"
+   ],
+   "msgs": [
+    "إدغام بغنة: الغنة ناقصة"
+   ]
+  },
+  {
+   "reciter": "Saood_ash-Shuraym_64kbps",
+   "ayah": "97:4",
+   "word": "مِّن",
+   "heard": "تَنَززَنُلمَلَااااءِكَتُوَررُۥحُفِۦۦهَاابِءِذنِرَببِهِمممِںںںكُللِءَمر",
+   "rules": [
+    "ghunnah"
+   ],
+   "sev": [
+    "khafi"
+   ],
+   "msgs": [
+    "الغنة ناقصة: أطِل الغنة حركتين"
+   ]
+  },
+  {
+   "reciter": "Saood_ash-Shuraym_64kbps",
+   "ayah": "103:2",
+   "word": "خُسْرٍ",
+   "heard": "ءِننننَلءِںںںسَاانَلَفِۦۦقُث",
+   "rules": [
+    "letter"
+   ],
+   "sev": [
+    "jali"
+   ],
+   "msgs": [
+    "نطقتَ ق بدل خ"
+   ]
+  },
+  {
+   "reciter": "Saood_ash-Shuraym_64kbps",
+   "ayah": "114:6",
+   "word": "وَٱلنَّاسِ",
+   "heard": "مِنَلجِننننَتِوَنننَاااس",
+   "rules": [
+    "ghunnah"
+   ],
+   "sev": [
+    "khafi"
+   ],
+   "msgs": [
+    "الغنة ناقصة: أطِل الغنة حركتين"
+   ]
+  },
+  {
+   "reciter": "Yasser_Ad-Dussary_128kbps",
+   "ayah": "1:2",
+   "word": "ٱلْعَـٰلَمِينَ",
+   "heard": "ءَلحَمدُلِللَااهِرَببِللَعَاالَمِۦۦۦۦن",
+   "rules": [
+    "added"
+   ],
+   "sev": [
+    "jali"
+   ],
+   "msgs": [
+    "زيادة: لَ"
+   ]
+  },
+  {
+   "reciter": "Yasser_Ad-Dussary_128kbps",
+   "ayah": "1:7",
+   "word": "ٱلضَّآلِّينَ",
+   "heard": "صِرَااطَللَذِۦۦنَءَنعَمتَعَلَيهِمغَيرِلمَغضُۥۥبِعَلَيهِموَلَضضَاااللِۦۦۦۦن",
+   "rules": [
+    "LazemMaddRule"
+   ],
+   "sev": [
+    "khafi"
+   ],
+   "msgs": [
+    "المد اللازم: ثلاث حركات بدل ست حركات"
+   ]
+  },
+  {
+   "reciter": "Yasser_Ad-Dussary_128kbps",
+   "ayah": "2:1",
+   "word": "الٓمٓ",
+   "heard": "ءَلِفلَاااممممِۦۦۦۦۦم",
+   "rules": [
+    "LazemMaddRule"
+   ],
+   "sev": [
+    "khafi"
+   ],
+   "msgs": [
+    "المد اللازم: ثلاث حركات بدل ست حركات"
+   ]
+  },
+  {
+   "reciter": "Yasser_Ad-Dussary_128kbps",
+   "ayah": "36:1",
+   "word": "يسٓ",
+   "heard": "يَااسِۦۦۦۦم",
+   "rules": [
+    "dropped"
+   ],
+   "sev": [
+    "jali"
+   ],
+   "msgs": [
+    "سقط حرف: ۦن"
+   ]
+  },
+  {
+   "reciter": "Yasser_Ad-Dussary_128kbps",
+   "ayah": "67:2",
+   "word": "عَمَلًۭا",
+   "heard": "ءَللَذِۦۦخَلَقَلمَوتَوَلحَيَااتَلِيَبڇلُوَكُمءَييُكُمءَحسَنُعَمَلَااوَهُوَلعَزِۦۦزُلغَفُۥۥۥۥر",
+   "rules": [
+    "idgham_ghunnah"
+   ],
+   "sev": [
+    "khafi"
+   ],
+   "msgs": [
+    "إدغام بغنة: الغنة ناقصة"
+   ]
+  },
+  {
+   "reciter": "Yasser_Ad-Dussary_128kbps",
+   "ayah": "112:1",
+   "word": "أَحَدٌ",
+   "heard": "قُلهُوَللَااهُءَحَدَ",
+   "rules": [
+    "qalqalah"
+   ],
+   "sev": [
+    "khafi"
+   ],
+   "msgs": [
+    "القلقلة غير ظاهرة على د"
+   ]
+  },
+  {
+   "reciter": "Yasser_Ad-Dussary_128kbps",
+   "ayah": "112:3",
+   "word": "يَلِدْ",
+   "heard": "لَميَلِدَوَلَميُۥۥلَدڇ",
+   "rules": [
+    "qalqalah"
+   ],
+   "sev": [
+    "khafi"
+   ],
+   "msgs": [
+    "القلقلة غير ظاهرة على د"
+   ]
+  },
+  {
+   "reciter": "Yasser_Ad-Dussary_128kbps",
+   "ayah": "113:5",
+   "word": "حَسَدَ",
+   "heard": "وَمِںںںشَررِحَااسِدِنءِذَااحَسَدَ",
+   "rules": [
+    "qalqalah"
+   ],
+   "sev": [
+    "khafi"
+   ],
+   "msgs": [
+    "القلقلة غير ظاهرة على د"
+   ]
+  },
+  {
+   "reciter": "Yasser_Ad-Dussary_128kbps",
+   "ayah": "114:4",
+   "word": "ٱلْخَنَّاسِ",
+   "heard": "مِںںںشَررِلوَسوَااسِلخَنننَاااااس",
+   "rules": [
+    "ghunnah"
+   ],
+   "sev": [
+    "khafi"
+   ],
+   "msgs": [
+    "الغنة ناقصة: أطِل الغنة حركتين"
+   ]
+  },
+  {
+   "reciter": "Yasser_Ad-Dussary_128kbps",
+   "ayah": "114:5",
+   "word": "ٱلنَّاسِ",
+   "heard": "ءَللَذِۦۦيُوَسوِصُفِۦۦصُدُۥۥرِنننَااااس",
+   "rules": [
+    "ghunnah"
+   ],
+   "sev": [
+    "khafi"
+   ],
+   "msgs": [
+    "الغنة ناقصة: أطِل الغنة حركتين"
+   ]
+  }
+ ],
+ "too_long": [
+  [
+   "Abdul_Basit_Mujawwad_128kbps",
+   "67:2",
+   31.2
+  ],
+  [
+   "Husary_Mujawwad_64kbps",
+   "67:2",
+   30.8
+  ],
+  [
+   "Minshawy_Mujawwad_64kbps",
+   "1:7",
+   34.8
+  ],
+  [
+   "Minshawy_Mujawwad_64kbps",
+   "103:3",
+   30.5
+  ]
+ ]
+}

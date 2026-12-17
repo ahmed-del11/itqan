@@ -1,0 +1,60 @@
+utterances checked: 300   skipped: {'skip_not_found': 25, 'skip_wordcount': 3}
+whole passage judged 'not the expected text' (too many mistakes): 1
+words with a real mistake: 756   caught: 503  = recall 66.5%
+correct words: 1211   wrongly flagged: 314 = 25.9%   precision 61.6%
+verify margin on real mistakes: p10 9.5  p25 14.7  median 23.5  p75 35.9  p90 56.4  (n=722)
+verify margin on correct words: p10 4.1  p25 11.0  median 20.9  p75 33.2  p90 52.9  (n=941)
+
+--- missed mistakes (sample)
+  الَّذينَ → اللِذينَ   dismissed: []  verify 17.21
+  في → فِ   dismissed: []  verify 23.76
+  إِنَّ → عِنن   dismissed: []  verify 14.69
+  قالوا → ءالوا   dismissed: []  verify 25.87
+  قَبلِ → ءَبلِ   dismissed: []  verify None
+  وَلَمّا → وُلَمما   dismissed: []  verify 43.97
+  الصّالِحونَ → عرصصالِحونَ   dismissed: []  verify 35.52
+  إِنَّ → إِمنَ   dismissed: []  verify 33.03
+  تَدعونَ → تَدعُنَ   dismissed: []  verify 34.1
+  اللَّهِ → اللرَهِ   dismissed: []  verify 15.05
+  فَقَد → ثَقَد   dismissed: ['نطقتَ ج بدل د']  verify 4.52
+  جاءَكُمُ → جااَكُمُ   dismissed: []  verify 42.36
+  الفَتحُ → الفَطحُ   dismissed: []  verify None
+  زَيَّنَ → زَييَمَ   dismissed: ['الشدة على ي غير ظاهرة', 'نطقتَ م بدل ن']  verify 6.42
+  لَهُم → لَهَم   dismissed: []  verify 7.1
+  دونِ → دُنِ   dismissed: []  verify 32.76
+  قاصِدًا → قاصِذًا   dismissed: []  verify 12.37
+  لَقَدِ → لِقَدِ   dismissed: []  verify None
+  وَمِنهُم → وِمِنهُم   dismissed: []  verify 0.06
+  المُؤمِنينَ → المُؤمِنيمَ   dismissed: []  verify 20.58
+  عَلَى → عِلَى   dismissed: []  verify 10.16
+  إِلَيهِ → إِلَيحِ   dismissed: []  verify 2.68
+  مَرجِعُكُم → مَغجِعُكُم   dismissed: []  verify 0.04
+  دَعواهُم → دَهوههُم   dismissed: []  verify 72.45
+  الأَرضِ → ارأَرضِ   dismissed: []  verify None
+
+--- false alarms (sample)
+  بِرَحمَةٍ (said بِرَحمَةٍ)  ['زيادة: تِ', 'نطقتَ ن بدل ه']  verify 20.55
+  إِلّا (said إِللا)  ['الشدة على ل غير ظاهرة', 'نطقتَ ه بدل ا']  verify 9.82
+  إِنَّ (said إِننَ)  ['سقط حرف: نننَ']  verify 36.73
+  هٰذا (said هذا)  ['نطقتَ د بدل ذ']  verify 15.39
+  عَليمٍ (said عَليمٍ)  ['نطقتَ مِن بدل ۦۦۦ', 'سقط حرف: ۦم']  verify 28.56
+  أوذينا (said أوذينا)  ['نطقتَ د بدل ۥ', 'سقط حرف: ۥذ']  verify 27.97
+  مِن (said مِن)  ['نطقتَ نء بدل ںں', 'سقط حرف: ںق']  verify 49.23
+  تَأتِيَنا (said تَأتِيَنا)  ['الهمزة مش واضحة — انطقها أوضح']  verify 24.37
+  وَمِن (said وَمِن)  ['نطقتَ ن بدل م']  verify 9.68
+  موسىٰ (said موسى)  ['نطقتَ س بدل ۥ']  verify 30.83
+  غَضبانَ (said غَضبانَ)  ['نطقتَ ض بدل ب']  verify 19.5
+  موسَى (said موسَى)  ['نطقتَ سء بدل ۥۥ', 'سقط حرف: س']  verify 36.45
+  مِنهُمُ (said مِنهُمُ)  ['نطقتَ ند بدل مم', 'سقط حرف: ه']  verify 25.71
+  الصَّلاةَ (said الصصَلاةَ)  ['الشدة على ص غير ظاهرة']  verify 13.52
+  إِنّا (said إِننا)  ['لم تُقرأ هذه الكلمة']  verify 19.86
+  اللَّهُ (said الللَهُ)  ['الشدة على ل غير ظاهرة']  verify 33.96
+  الَّذي (said اللَذي)  ['الشدة على ل غير ظاهرة']  verify 18.01
+  فَاستَجابَ (said فَاستَجابَ)  ['نطقتَ ڇ بدل َ']  verify 32.93
+  تَستَفتِحوا (said تَستَفتِحوا)  ['نطقتَ ث بدل ۥ', 'سقط حرف: ۥف']  verify 34.7
+  الشَّيطانُ (said الششَيطانُ)  ['الشدة على ش غير ظاهرة']  verify 10.71
+  لا (said لا)  ['نطقتَ ه بدل ا']  verify 8.2
+  مِن (said مِن)  ['لم تُقرأ هذه الكلمة']  verify 47.59
+  قُوَّةٍ (said قُووَةٍ)  ['الشدة على و غير ظاهرة']  verify 11.38
+  اللَّهِ (said الللَه)  ['الشدة على ل غير ظاهرة', 'سقط حرف: اااه']  verify 27.65
+  اتَّخَذوا (said اتتَخَذوا)  ['الشدة على ت غير ظاهرة', 'نطقتَ د بدل ذ']  verify 107.25

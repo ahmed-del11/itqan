@@ -1,0 +1,27 @@
+learners: 159   judged 'not this ayah': 0
+BASIC level — words read right (per the human transcript) but flagged: 48/1245 = 3.9%
+BASIC level — words with a real letter/haraka mistake: 27, caught 5
+TAJWEED level — ikhfa: learners who got it wrong 94, caught 20 (recall 21%); got it right 65, wrongly corrected 0 (0%)
+TAJWEED level — qalqalah: learners who got it wrong 58, caught 24 (recall 41%); got it right 101, wrongly corrected 0 (0%)
+
+--- basic-level false alarms
+    9  عَلَّـٰمُ: الشدة على ل غير ظاهرة
+    3  عِلْمَ: الحركة: فتحة بدل كسرة
+    3  ٱلْغُيُوبِ: سقط حرف: ۥۥبڇ
+    2  عِلْمَ: نطقتَ ء بدل ع
+    2  ٱلْغُيُوبِ: نطقتَ ف بدل ۥ | سقط حرف: ۥبڇ
+    1  عَلَّـٰمُ: نطقتَ و بدل م
+    1  ٱلْغُيُوبِ: سقط حرف: ۥۥۥبڇ
+    1  لَنَآ: نطقتَ ه بدل ا
+    1  عَلَّـٰمُ: الشدة على ل غير ظاهرة | الحركة: كسرة بدل ضمة
+    1  ٱلْغُيُوبِ: نطقتَ ت بدل ۥ | سقط حرف: ۥۥۥبڇ
+    1  أَنتَ: نطقتَ م بدل ء | سقط حرف: َںںں
+    1  لَا: لم تُقرأ هذه الكلمة
+    1  ٱلْغُيُوبِ: نطقتَ ت بدل ۥ | سقط حرف: ۥبڇ
+    1  أَنتَ: نطقتَ ي بدل ں
+    1  ٱلْغُيُوبِ: نطقتَ ر بدل ۥ | سقط حرف: ۥۥبڇ
+    1  أَنتَ: لم تُقرأ هذه الكلمة
+    1  ٱلْغُيُوبِ: نطقتَ د بدل ل
+    1  ٱلْغُيُوبِ: الحركة: كسرة بدل ضمة
+    1  عِلْمَ: نطقتَ ي بدل ِ
+    1  أَنتَ: سقط حرف: َںںں

@@ -1,0 +1,26 @@
+# macOS / editors
+.DS_Store
+.claude/
+# raw research data (reproducible, ~600 MB)
+/data/
+# Xcode / build output
+app/build/
+app/build_assets/
+**/xcuserdata/
+**/DerivedData/
+# local design-tool state
+app/.impeccable/
+# personal recordings used for local engine tests (not published)
+app/Tasmee/Data/demo/
+# prototype: environments, audio, model weights, recordings
+prototype/.venv/
+prototype/audio/
+prototype/audio_sheikhs/
+prototype/my_recordings/
+prototype/models/
+prototype/cards/
+__pycache__/
+*.pyc
+.build/
+.swiftpm/
+*.xcuserstate
