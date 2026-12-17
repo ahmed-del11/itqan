@@ -15,7 +15,7 @@
   <img src="docs/video/itqan-demo.gif" alt="طالب يجرّب التطبيق: يقرأ فيظهر الخطأ تحت الكلمة ثم يشرح التطبيق سببه" width="720">
 </a>
 
-<sub>▶︎ اضغط على الصورة لمشاهدة الفيديو كاملًا بالصوت (٣٣ ثانية)</sub>
+<sub>▶︎ اضغط على الصورة لمشاهدة الفيديو كاملًا بالصوت (٤٤ ثانية)</sub>
 
 <br><br>
 
@@ -51,16 +51,22 @@
 
 <table dir="rtl">
 <tr>
-<td width="25%" align="center"><img src="docs/screens/reader.jpg" width="190"><br><b>الصفحة هي التطبيق</b><br><sub>المصحف حاضر أمامك وأنت تقرأ، والأدوات تتراجع إلى الخلفية</sub></td>
-<td width="25%" align="center"><img src="docs/screens/mistake.jpg" width="190"><br><b>يشرح الخطأ</b><br><sub>الكلمة، والحرف المقصود بلون مختلف، وما قرأته وما كان مطلوبًا</sub></td>
-<td width="25%" align="center"><img src="docs/screens/listening.jpg" width="190"><br><b>يسمعك مباشرة</b><br><sub>يفحص كل ثانية من نَفَسك، ويتابع صوتك صفحةً بعد صفحة</sub></td>
-<td width="25%" align="center"><img src="docs/screens/night.jpg" width="190"><br><b>للقراءة في الليل</b><br><sub>أربعة مظاهر: تلقائي وأبيض وعاجي وليلي</sub></td>
+<td width="25%" align="center"><img src="docs/screens/reader.jpg" width="190"><br><b>الصفحة هي التطبيق</b><br><sub>المصحف أمامك وأنت تقرأ. تحت الكلمة الخاطئة خطّ أحمر، وفي الأسفل «خطآن · راجعها»</sub></td>
+<td width="25%" align="center"><img src="docs/screens/detail.jpg" width="190"><br><b>يشرح الخطأ</b><br><sub>ما قرأته والصواب جنبًا إلى جنب، والحرف المقصود بلون مختلف، وسبب الخطأ بجملة</sub></td>
+<td width="25%" align="center"><img src="docs/screens/summary.jpg" width="190"><br><b>ملخّص الجلسة</b><br><sub>كل خطأ بمكانه ونوعه. تضغط عليه فتعيد الآية</sub></td>
+<td width="25%" align="center"><img src="docs/screens/listen.jpg" width="190"><br><b>استمع إلى الشيخ</b><br><sub>شريط تشغيل يتبع الكلمة التي تُتلى، مع تكرار الآية والمقطع</sub></td>
 </tr>
 <tr>
-<td align="center"><img src="docs/screens/flow-sepia.jpg" width="190"><br><b>صفحات أو نص متدفّق</b><br><sub>حجم الخط بيدك، والمصحف بخط مجمع الملك فهد</sub></td>
-<td align="center"><img src="docs/screens/warsh.jpg" width="190"><br><b>سبع روايات للعرض</b><br><sub>حفص وورش وقالون والدوري والسوسي وشعبة والبزّي</sub></td>
-<td align="center"><img src="docs/screens/index.jpg" width="190"><br><b>فهرس السور والأجزاء</b><br><sub>بحث سريع، ومعه علامة على السور التي فيها أخطاء</sub></td>
-<td align="center"><img src="docs/screens/settings.jpg" width="190"><br><b>كل شيء بيدك</b><br><sub>الرواية، وطريقة العرض، ومستوى التصحيح، والمظهر</sub></td>
+<td width="25%" align="center"><img src="docs/screens/listenopt.jpg" width="190"><br><b>خيارات الاستماع</b><br><sub>تكرار كل آية، ومن آية إلى آية، وتكرار المقطع، والسرعة، والانتقال للسورة التالية</sub></td>
+<td width="25%" align="center"><img src="docs/screens/night.jpg" width="190"><br><b>مظهر ليلي</b><br><sub>أربعة مظاهر: تلقائي وأبيض وعاجي وليلي</sub></td>
+<td width="25%" align="center"><img src="docs/screens/flow.jpg" width="190"><br><b>نص متدفّق</b><br><sub>بديل عن صفحات المصحف، وحجم الخط بيدك</sub></td>
+<td width="25%" align="center"><img src="docs/screens/hide.jpg" width="190"><br><b>تسميع من الحفظ</b><br><sub>آيات باهتة أو مخفية تمامًا، فتقرأ من ذاكرتك</sub></td>
+</tr>
+<tr>
+<td width="25%" align="center"><img src="docs/screens/warsh.jpg" width="190"><br><b>رواية ورش</b><br><sub>سبع روايات للعرض بخط مجمع الملك فهد</sub></td>
+<td width="25%" align="center"><img src="docs/screens/index.jpg" width="190"><br><b>فهرس السور والأجزاء</b><br><sub>بحث سريع، وعلامة على السور التي فيها أخطاء</sub></td>
+<td width="25%" align="center"><img src="docs/screens/settings.jpg" width="190"><br><b>كل شيء بيدك</b><br><sub>الرواية، وطريقة العرض، ومستوى التصحيح، والمظهر</sub></td>
+<td></td>
 </tr>
 </table>
 
@@ -68,7 +74,7 @@
 
 - **التسميع من الحفظ:** أخفِ الآيات (باهتة أو مخفية تمامًا) واقرأ من ذاكرتك، فيصحّح لك دون أن ترى النص.
 - **استمع إلى الشيخ:** يقرأ لك الآية أو المقطع بصوت عبد الباسط (مرتّل ومجوّد) أو الحصري أو المنشاوي أو العفاسي. يتبع المصحف الكلمة التي تُتلى، ويكرّر الآية ١ أو ٢ أو ٣ أو ٥ أو ١٠ مرات أو بلا حدّ، ويدعم التحميل للاستماع بلا إنترنت (لرواية حفص).
-- **قارن قراءتك بقراءة الشيخ:** في شاشة الخطأ تسمع **قراءتك** بجانب **الكلمة نفسها بصوت الشيخ**.
+- **قارن قراءتك بقراءة الشيخ:** في شاشة الخطأ زرّان: **قراءتك** (تسمع كلمتك بصوتك) و**الشيخ** (الكلمة نفسها بصوت الشيخ)، وتحتهما «اسمع الآية كاملة بصوت الشيخ». فتصحّح بأذنك، لا بقراءة النص فقط.
 - **ملخّص الجلسة:** بعد التوقف تراجع كل ما أخطأت فيه، وتعيد الآية بضغطة.
 - **تتبّع إذا أعدت القراءة:** إن رجعت وأعدت كلمةً أخطأت فيها وقرأتها صوابًا، زال الخطأ.
 - **لمسة اهتزاز** عند الخطأ، و**VoiceOver** لكل عنصر، و**Dynamic Type** لنصوص الواجهة.
